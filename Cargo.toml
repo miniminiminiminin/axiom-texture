@@ -12,7 +12,7 @@ repository = "https://github.com/miniminiminiminin/axiom-texture"
 exclude = ["/docs/*.jpg", "/.github", "/deny.toml"]
 
 [dependencies]
-png = "0.17"
+png = "0.18"
 rayon = "1"
 
 [target.'cfg(windows)'.dependencies.windows]
