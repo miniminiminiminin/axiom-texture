@@ -1,0 +1,13 @@
+# Bone that has lain out for years: chalk white where the sun has it, checked along its grain, pitted, yellow and earthy underneath.
+ground colour #d9d0bd rough .85 soft .9
+without aged
+gene tone noise 90 oct 7 gain .62 ragged 0 stain #dcd3c4 to #ffffff by tone
+gene grain_ noise 7 80 7 oct 4 gain .6 ragged 0 height .7 stain #d6cbb9 to #ffffff by grain_
+gene check noise 30 330 30 oct 3 ridge 1 gain .45 warp 5 60 curve .955 .99 height -2 colour #7d6d58 much .7
+gene pore cells 7 dome share .4 vary .7 gather .8 curve .2 .6 height -1.2 stain #c4b49c much .7
+gene stain_ noise 60 oct 6 curve .52 .72 colour #b89f78 much .5
+gene lich noise 40 oct 6 gain .68 curve .62 .70 when up .3 .8 colour #a3a78e much .5
+gene low1 stands height 14 6 curve .46 .16 colour #8f7a5d much .7
+gene high stands height 10 4 curve .56 .9 colour #e6dfd0 much .7
+gene foot is y curve .28 .02 colour #a08a66 much .7
+gene under is up curve .35 .05 stain #cdbb9f much .6

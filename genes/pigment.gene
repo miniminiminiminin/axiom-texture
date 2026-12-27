@@ -1,0 +1,7 @@
+# Colour ground so fine that it cakes: it stands in lumps, breaks in cliffs, and gives no light back but its own.
+ground colour #7a4a26 rough 1 soft 1
+gene lump cells 2.2 plane oct 4 gain .62 height .8
+gene fine noise .9 oct 4 gain .7 height .25
+gene pale stands height 3 1 curve .52 .85 stain #ffffff much .2
+gene low stands height 3 1.1 curve .46 .15 stain #8c8a90 much .5
+without aged

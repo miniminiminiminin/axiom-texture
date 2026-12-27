@@ -1,0 +1,5 @@
+# Dust: it comes down everywhere, stays where nothing wipes it, and lies thickest in the hollows.
+gene low stands height 5 .5 ramp .62 .30
+gene film noise 38 oct 5 curve .30 .75 when up .55 .95 colour #9a9085 rough .95 metal 0 soft .9 coat .25 ragged .66 much .30
+gene hollow is low when up .35 .8 colour #8b8175 rough 1 metal 0 soft 1 coat 0 much .75
+gene specks cells 2.2 dome vary .9 share .16 curve .5 .7 when up .6 .9 colour #b8b0a4 rough 1 metal 0 much .7

@@ -1,0 +1,17 @@
+name: ci
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo build --release --locked --all-targets
+      - run: cargo test --release --locked   # those that need a graphics card are ignored here
+      - run: cargo clippy --release --locked --all-targets -- -D warnings
+  language:   # reading genomes works everywhere
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo test --release --locked

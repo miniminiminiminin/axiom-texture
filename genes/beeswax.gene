@@ -1,0 +1,11 @@
+# A block of beeswax out of the mould, dull with the bloom that comes with years, chipped where it was broken for use.
+ground colour #a8742a rough .36 soft .3 deep 3
+gene pool noise 30 oct 5 colour #8f6126 to #b88a3e by pool
+gene old noise 44 oct 7 curve .5 .64 colour #7c5222 much .55
+gene bloom noise 34 oct 9 gain .66 curve .48 .7 colour #bda671 deep 2 rough .75 much .5
+gene grime stands height 5 1.6 curve .44 .2 colour #4d371f rough .8 much .6
+gene knock strokes 9 wide .3 way 20 loose .7 share .5 height -.3 stain #f0dcae much .5
+gene pit cells 6 dome share .14 vary .9 curve .1 .4 height -.4 colour #6d4a20 much .5
+gene bee cells 7 dome share .1 vary .9 curve .1 .3 colour #2f2010 much .8
+without aged
+with dust .5

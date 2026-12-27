@@ -1,0 +1,15 @@
+# Old jeans torn to fibre and pressed hard with a little resin.
+ground colour #2c3a4d rough .62 soft .7 coat .25 coat_rough .34
+gene tone noise 30 9 30 oct 4 colour #253244 to #3a4b60 by tone
+gene pulp noise 5.5 2 5.5 oct 6 gain .72 warp 3 7 curve .30 .70 stain #5b6470 to #ffffff by pulp
+gene navy noise 7 2.4 7 oct 6 gain .68 warp 4 8 seed 5 curve .56 .62 colour #141c29 much .8
+gene pale_ noise 6 2.2 6 oct 6 gain .70 warp 4 8 seed 9 curve .60 .67 colour #7c8fa1 much .75
+gene white_ noise 4 1.6 4 oct 6 gain .72 warp 3 6 seed 12 curve .67 .73 colour #b7bfc4 much .8
+gene fib1 strokes 9 wide .16 loose 6 bend .5 share 1 gather .5 vary .9 colour #8c9cab much .45
+gene fib2 strokes 6 wide .14 loose 6 bend .5 share .7 gather .6 vary .9 seed 7 colour #c9cfd2 much .55
+gene fib3 strokes 8 wide .18 loose 6 bend 1.6 share 1 gather .4 vary .9 seed 9 colour #101722 much .6
+gene thread_ strokes 16 wide .42 loose 6 bend .9 share .05 gather .7 vary .8 seed 11 colour #b9b3a4 height .05
+gene pit cells 3 1.6 3 dome share .3 vary .9 height -.2 stain #6b7078
+gene rough_ noise 6 oct 6 gain .65 when up .75 .4 height .6 coat 0 rough .9
+with aged .5
+with dust .2

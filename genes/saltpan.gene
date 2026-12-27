@@ -1,0 +1,16 @@
+# The floor of a dead salt lake: a white crust that grew too wide for itself and broke in plates, their rims pushed up, mud in the cracks.
+ground colour #cfc6b4 rough .8 soft .9
+without aged
+gene lie noise 700 oct 3 gain .5 ragged 0 height 7
+gene plate cells 430 border flat jitter .95 warp 60 190
+gene rim_ is plate curve .13 .02 height 15 colour #e6e0d2 much .9
+gene plate2 cells 150 border flat jitter .95 warp 24 70 seed 9
+gene rim2 is plate2 curve .12 .02 height 4 colour #ded7c8 much .7
+gene bloom noise 110 oct 7 gain .66 curve .38 .66 colour #ebe7dc rough .9 much .85 height 2
+gene pop cells 19 dome share .7 vary .85 gather .5 warp 5 12 oct 3 height 4 stain #ddd4c4 to #ffffff by pop
+gene crust noise 14 oct 5 gain .72 ragged 0 height 4 stain #cfc5b3 to #ffffff by crust
+gene mud noise 180 oct 6 gain .6 curve .58 .74 stain #c0ac8c much .55
+gene gap is plate curve .022 .008 height -14 colour #6d5a43 much .95
+gene gap2 is plate2 curve .020 .006 height -6 colour #85715a much .75
+gene shine cells 5 number curve .90 .96 rough .25 stain #ffffff much .8
+gene low1 stands height 12 4 curve .46 .18 stain #a8987f much .55

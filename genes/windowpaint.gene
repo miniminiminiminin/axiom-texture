@@ -1,0 +1,6 @@
+# White lead on a window: chalk where the sun is, gone where the rain stood.
+from flakebench
+gene hold noise 190 60 80 oct 8 gain .6 curve .02 .22
+gene prime noise 70 16 22 oct 8 gain .62 curve .36 .375 when hold .3 .55 colour #b1a592 rough .85 soft .9 height .15
+gene top fill when prime .75 .95 when lost .6 .4 when hold .35 .6 colour #c9c5ba rough .7 soft .7 height .3
+gene drop_ fill much 0

@@ -1,0 +1,10 @@
+# A coral skeleton with a skin of metal oxide on it: turquoise, violet where the skin is thicker, lime where it has rubbed off.
+ground colour #8ad3da rough .34 soft .8 metal .22 film 330 coat .5 coat_rough .14
+gene hue noise 40 oct 4 colour #8497d2 to #8fe0da by hue much .7
+gene thick noise 46 oct 4 film 420 much .9
+gene cup cells 2.6 dome vary .3 share .95 gather 0 height .55
+gene hole cells 2.6 dome vary .3 share .95 gather 0 seed 0 curve .60 .86 height -1.1 colour #1d4a58 metal .1 much .85
+gene tip is y ramp .45 .95 colour #d8eeee metal .15 much .6
+gene root is y ramp .32 .03 colour #6b5d4d metal .1 rough .85 much .8
+gene lime noise 17 oct 7 gain .64 curve .58 .68 colour #d6cbb6 metal 0 rough .85 film 0 much .85
+gene low stands height 4 .6 curve .42 .12 colour #2f4d55 metal .1 rough .9 much .45

@@ -1,0 +1,5 @@
+# Years of being slid about: long thin lines, and patches of short ones.
+gene long strokes 70 wide .16 way 20 loose .9 vary .8 share .30 height -.02 rough .55 much .7
+gene fine strokes 16 wide .10 way 35 loose .8 vary .9 share .8 rough .5 height -.008 much .5
+gene where noise 50 oct 4 curve .45 .65
+gene rubbed strokes 7 wide .10 way -10 loose .35 vary .7 share .9 when where 0 1 rough .6 height -.008 much .6

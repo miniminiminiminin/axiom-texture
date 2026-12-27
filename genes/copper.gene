@@ -1,0 +1,17 @@
+# Beaten thin with a round hammer; where rain stood on it for years it went brown, and then green.
+ground colour #c48a6a rough .17 metal 1
+gene blow cells 9.5 scoop jitter .9 warp 1 9 height 1.7
+gene planish cells 5 scoop jitter 1 height .3
+gene tone noise 30 oct 5 colour #a66b50 to #d09a7c by tone much .7
+gene oxide noise 34 oct 7 gain .62 curve .48 .72 colour #6b4434 rough .36 metal .8 much .7
+gene hue noise 13 oct 6 curve .52 .75 colour #855450 rough .24 metal .95 much .4
+gene lows stands height 12 1.6 curve .56 .36
+gene stood noise 95 oct 7 gain .60 curve .50 .58
+gene brown is stood curve 0 .3 colour #3f2a20 rough .75 metal .2 much .9
+gene patchy noise 7 oct 7 gain .68 curve .30 .62 when stood .15 .9
+gene green is patchy colour #3f7367 to #8fb3a6 by patchy rough .95 soft .9 metal 0 height .12 much .92
+gene inlow noise 5 oct 7 gain .68 curve .44 .60 when lows .3 1 when oxide .2 .9 colour #5b8a7c rough .95 soft .9 metal 0 height .08 much .8
+gene powder noise 2 oct 6 gain .7 when green .2 .9 stain #ffffff to #80a297 by powder height .16
+gene wiped strokes 20 wide .5 way 30 loose .5 vary .8 share .5 when green .9 .2 rough .20 colour #c98d70 metal 1 much .35
+with scratched .5
+with dust .15

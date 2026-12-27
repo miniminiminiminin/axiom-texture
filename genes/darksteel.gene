@@ -1,0 +1,14 @@
+# A steel table top blackened with oil and heat: the scale worn through in the middle of the work, rings of old cans, a wipe of the rag, rust at the edge.
+ground colour #2b2c2e rough .42 metal .7 brushed .25
+gene roll strokes 90 wide .3 way 3 loose .02 share .9 vary .6 stain #b4b4b8 rough .52 height -.006 much .85
+gene scale noise 60 oct 8 gain .64 curve .44 .58 colour #17181a rough .34 metal .45 much .85
+gene scale2 noise 17 oct 7 gain .66 curve .50 .60 colour #1b1c1f rough .55 metal .3 much .6
+gene worn noise 90 oct 7 gain .62 curve .56 .74 colour #55565a rough .30 metal .95 much .6
+gene oil noise 48 oct 7 gain .66 curve .46 .70 rough .3 coat .45 coat_rough .26 stain #a09b97 much .75
+gene streak strokes 46 wide .5 way 6 loose .12 share .5 vary .6 rough .34 coat .1 stain #b9b6b2 much .55
+gene edge_ is oil waves 1 curve .5 1 stain #5e564e much .5
+gene specks cells 5 dome vary .95 share .14 curve .1 .5 colour #40291d rough .85 metal 0 height .03 much .75
+gene pits cells 2.4 dome vary .95 share .18 height -.05 stain #6a6460
+gene rag strokes 80 wide 2.4 way 24 loose .25 share .16 vary .6 rough .26 much .5
+with scratched 1.8
+with dust .4

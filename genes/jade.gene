@@ -1,0 +1,7 @@
+# Nephrite: clear green stone full of felted fibres that turn light aside, so it goes in here and comes out there, the paler the thinner it is.
+clear 1.61 235 95 200
+ground colour #b9c8a4 rough .12 soft .5 deep 1.6
+gene cloud noise 30 13 22 oct 7 gain .62 tilt 24 10 warp 10 18 curve .40 .72 deep .45 much .85
+gene felt noise 5 oct 6 gain .7 curve .45 .75 deep .8 much .5
+gene vein noise 40 11 26 oct 6 ridge 1 tilt 30 -14 warp 8 22 curve .90 .985 deep .3 through .6 colour #dfe0cc much .7
+gene rust_ noise 24 oct 6 curve .62 .80 when vein .1 .6 through .5 colour #a9794a much .6

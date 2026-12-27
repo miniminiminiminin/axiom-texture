@@ -1,0 +1,6 @@
+# Lichen: pale crusts that grow outward from a spore, a millimetre a year, lobe over lobe.
+gene spore cells 34 dome share .45 vary .7 curve .90 .93
+gene crept spread spore 11 ragged 1.6
+gene crust is crept curve .04 .14 colour #8f9588 to #b9bba9 by crept rough 1 soft 1 metal 0 coat 0 height .3 much .92
+gene lobe noise 3.2 oct 5 steps 4 .8 when crust .3 1 height 1.0 stain #ffffff to #7f8579 by lobe
+gene cups cells 1.5 dome share .22 vary .6 curve .4 .7 when crept .5 .9 colour #55523f height .3

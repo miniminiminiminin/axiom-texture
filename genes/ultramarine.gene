@@ -1,0 +1,4 @@
+# Lapis, ground.
+from pigment
+ground colour #141f74 rough 1 soft 1
+gene tone noise 7 oct 5 colour #0e1658 to #1f3190 by tone

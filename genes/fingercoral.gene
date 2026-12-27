@@ -1,0 +1,9 @@
+# The skeleton of a cauliflower coral, bleached: every branch set with warts, every wart with the cups of the animals that built it.
+ground colour #d6cfc1 rough .9 soft .95 deep .8
+gene wart cells 2.3 dome vary .4 share .95 gather 0 height .55
+gene cup cells 1.05 border gather 0 curve .06 .2 height -.14 stain #c4b9a4
+gene low stands height 7 4 curve .46 .12 stain #87735a much .7
+gene tip is y ramp .45 .95 colour #ded8cb much .5
+gene root is y ramp .3 .02 colour #7f6d53 much .7
+gene age noise 24 oct 6 curve .5 .72 stain #b7a68a much .5
+without aged

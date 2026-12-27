@@ -1,0 +1,30 @@
+# The top of a steel workbench: mill scale worn through in islands, oil, thirty years of things slid over it, rust in from the edges.
+ground colour #2e2e30 rough .34 metal .75 soft .3
+gene dish noise 260 oct 2 height 1.8
+gene plate noise 260 70 180 oct 5 colour #262627 to #3a3939 by plate
+gene wear noise 230 oct 3 seed 8 curve .36 .66
+gene bald noise 80 oct 8 gain .74 curve .535 .56 colour #403d3b rough .36 metal 1 much .85
+gene bald2 noise 22 oct 8 gain .76 seed 4 curve .54 .57 when wear .3 1 colour #5a5651 rough .38 metal 1 much .75
+gene varnish noise 105 oct 8 gain .72 seed 12 curve .575 .60 colour #241c17 rough .46 metal .3 much .85
+gene dents cells 34 dome flat share .16 vary .95 curve 0 1 height -.35
+gene rub1 strokes 17 wide .10 way 15 loose 2 vary .8 share 1 gather .35 when wear 0 .7 colour #837e77 rough .33 metal 1 much .55
+gene rub2 strokes 48 wide .16 way 40 loose 1.1 vary .8 share 1 gather .6 colour #7b766f rough .30 metal 1 much .6
+gene rub3 strokes 90 wide .22 way -20 loose .6 vary .85 share .9 gather .75 seed 3 colour #8d8880 rough .30 metal 1 much .65
+gene cut_ strokes 230 wide .55 way 25 loose 1.8 vary .9 share .55 gather .5 bend .12 height -.10 colour #a09b93 rough .27 metal 1 much .8
+gene oil noise 120 oct 7 gain .62 seed 21 warp 10 36 curve .580 .592 stain #5a5149 rough .13 metal .5 much .85
+gene brim is oil curve .02 .5 when oil 1 .5 stain #3d3129 much .7
+gene drops cells 30 dome flat share .10 vary .95 gather .9 warp 1.2 7 curve .02 .06 stain #4f463f rough .15 much .8
+gene tin cells 190 dome flat share .34 vary .5 gather 0
+gene ring_ is tin curve .040 .060 when tin .11 .09 stain #2f231b rough .5 metal .4 much .85
+gene ringrust noise 11 oct 7 gain .7 curve .48 .56 when ring_ .2 .8 colour #6b3f24 rough .9 metal 0 much .8
+gene spot noise 46 oct 8 gain .72 seed 31 curve .645 .67 colour #57361f rough .92 metal 0 soft .9 height .12
+gene bite noise 46 oct 8 gain .70 curve .42 .58 when rim 6 0
+gene rusty is bite curve .15 .4 colour #4c2d1c rough .95 metal 0 soft .9 height .14
+gene fresh noise 9 oct 7 gain .70 curve .50 .62 when bite .3 .9 colour #87502a much .75
+gene flake_ noise 20 oct 7 gain .60 steps 4 .3 when bite .4 1 height .45
+gene pit cells 2.6 dome vary .95 share .45 when bite .2 .8 height -.45 stain #4a3527
+gene spatter cells 46 dome share .06 vary .95 gather .9 curve .0 .5 height .7
+gene paint cells 24 dome share .05 vary .95 seed 6 warp .8 4 curve .03 .10 colour #a9a69c rough .55 metal 0 soft .5 height .08 much .9
+with aged .35
+with scratched .9
+with dust .16

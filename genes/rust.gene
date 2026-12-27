@@ -1,0 +1,13 @@
+# Iron that stood in the rain: rust crept from where it began, and where it is oldest it lifts off in scales.
+ground colour #57341f rough .85 soft .85 metal .05
+gene hue noise 34 oct 7 gain .62 colour #352019 to #7d4526 by hue
+gene low_ stands height 7 .9 curve .5 .28 colour #8b5233 much .8
+gene lip stands height 4 .5 curve .55 .85 stain #cbb3a4 rough .6 much .6
+gene seep noise 20 oct 7 gain .62 curve .50 .66 when low_ 0 .6 colour #9f6238 much .8
+gene powder noise 3 oct 6 gain .7 curve .55 .8 when low_ .1 .8 colour #b58553 much .55
+gene dark noise 26 oct 6 curve .54 .70 colour #2a1d18 rough .6 much .75
+gene blister grow 7 spots vary 1 jitter 2 near seep when seep .1 .6 curve .30 .85 height .7 stain #d9a98a much .7
+gene burst_ is blister curve .72 .95 height -.9 colour #3a1d12 rough .95 much .8
+gene pit grow 2.6 spots vary 1 jitter 2 near dark .4 wider seep 1.8 when lip .7 .1 curve .45 .95 height -.35 colour #2b1812 much .5
+gene shine noise 14 oct 6 curve .6 .75 when dark .3 .9 metal .5 rough .38 much .6
+with dust .1

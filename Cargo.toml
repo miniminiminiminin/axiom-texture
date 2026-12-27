@@ -1,0 +1,30 @@
+[package]
+name = "axiom-texture"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.87"
+license = "MIT OR Apache-2.0"
+description = "Grow physically based texture maps from a few lines of text: every texel is computed by genes and cellular automata on the graphics card, with no scans and no pictures"
+keywords = ["texture", "procedural", "pbr", "gpu", "cellular-automata"]
+categories = ["graphics", "rendering", "game-development"]
+readme = "README.md"
+exclude = ["/docs/*.jpg", "/.github"]
+
+[dependencies]
+png = "0.17"
+rayon = "1"
+
+[target.'cfg(windows)'.dependencies.windows]
+version = "0.62.2"
+features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Direct3D",
+    "Win32_Graphics_Direct3D12",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+    "Win32_Security",
+    "Win32_System_Threading",
+]
+
+[package.metadata.docs.rs]
+targets = ["x86_64-pc-windows-msvc", "x86_64-unknown-linux-gnu"]

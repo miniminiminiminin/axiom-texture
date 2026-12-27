@@ -1,0 +1,27 @@
+# A slice of a trunk, sawn and left to dry: rings, cracks that run out from the middle, and its bark still on.
+ground colour #a07c5a rough .78 soft .7
+gene big noise 60 oct 5 stain #ffffff to #a08a75 by big
+gene ring rings 1.9 vary 1 at 9 0 -6 warp 6 42
+gene late is ring curve .30 .95 stain #7d6350 much .9 height .10
+gene line is ring ramp .84 1 stain #6b5342 height .06
+gene each is ring.piece stain #ffffff to #a18d79 by each
+gene heart is axis curve .62 .25 stain #97765e much .85
+gene saw strokes 40 solid wide .35 way 24 loose .05 share .7 gather .4 when up .8 .95 stain #8d8175 height -.12 much .5
+gene ray noise 5 120 5 fan 40 oct 2 ridge 1 gain .3 warp 1.2 40 curve .962 .986 when up .8 .95 when axis .03 .12 height -7 colour #120b07
+gene ray2 noise 2.4 46 2.4 fan 40 oct 3 ridge 1 gain .4 warp 1 20 curve .955 .99 when up .8 .95 height -1.6 colour #2a1c13 much .9
+gene check split 9 9 9 deep 5 loose .8 wide .25 warp 1 5 when up .8 .95 height -.4 colour #2f2118 much .5
+gene grey noise 34 oct 7 gain .62 curve .4 .7 when up .7 .9 colour #75675a much .7
+gene dark noise 20 oct 6 curve .52 .78 stain #6b5949 much .8
+gene skin noise 50 oct 3 curve .2 .5 when axis .80 .86 colour #3d2c20 much .9
+gene bark_ fill when up .8 .55 colour #66564a
+gene hue noise 14 40 14 oct 7 gain .62 when bark_ .2 .8 stain #ffffff to #95816f by hue
+gene fibre cells 1.6 12 1.6 plane oct 4 gain .66 when bark_ .2 .8 height .6
+gene deep_ stands height 9 3.4 curve .46 .16 when bark_ .2 .8 colour #21150e much .92
+gene deeper stands height 4 1.5 curve .44 .14 when bark_ .2 .8 stain #5b4231 much .7
+gene pale stands height 7 2.2 curve .54 .82 when bark_ .2 .8 colour #8f867b much .55
+gene weather noise 24 60 24 oct 8 gain .72 curve .47 .58 when bark_ .2 .8 when deep_ .6 .1 colour #8d8a80 much .65
+gene rust_ noise 15 34 15 oct 8 gain .72 seed 5 curve .52 .61 when bark_ .2 .8 when deep_ .7 .2 colour #7a4a2c much .6
+gene algae noise 30 oct 8 gain .72 seed 8 curve .55 .64 when bark_ .2 .8 when deep_ .8 .2 colour #5d6338 much .5
+gene cambium is axis curve .80 .85 when up .7 .9 colour #3a2519 much .85
+with dust .3
+without aged.rub5

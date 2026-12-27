@@ -1,0 +1,20 @@
+# Turf after rain, by the water: short green blades lying over dark wet soil, a good deal of last year's straw among them.
+ground colour #5f5140 rough .8 soft 1 coat .1 coat_rough .4
+without aged
+gene lie noise 480 oct 4 gain .5 ragged 0 height 12
+gene hump noise 130 oct 5 gain .56 ragged 0 height 20
+gene soil noise 50 oct 7 gain .66 ragged 0 stain #c5bfb5 to #ffffff by soil height 4
+gene clod cells 14 dome share .7 vary .7 gather .3 warp 4 11 oct 2 height 2.6 stain #b9b2a6 to #ffffff by clod
+gene moss noise 46 oct 6 gain .66 curve .42 .64 colour #4a4c31 to #62633f by moss rough .95 coat 0 much .8 height 2
+gene mat noise 70 oct 5 gain .64 curve .22 .50
+gene b1 strokes 40 wide 4 loose 2 vary .8 share 1 gather .1 bend .7 seed 31 when mat 0 .6 height 1.8 colour #4e5233 to #666b40 by piece rough .75 coat .06 much .9
+gene b2 strokes 30 wide 3.8 loose 2 vary .8 share 1 gather .1 bend .8 seed 32 when mat 0 .6 height 1.8 colour #545837 to #6e7345 by piece rough .75 coat .06 much .9
+gene straw strokes 50 wide 3.4 loose 2 vary .9 share 1 gather .3 bend .5 seed 21 height 1.6 colour #8c7e60 to #ada07c by piece much .85
+gene b3 strokes 46 wide 3.8 loose 2 vary .8 share 1 gather .2 bend .6 seed 33 when mat 0 .7 height 2 colour #595e39 to #797e4c by piece rough .7 coat .08 much .9
+gene b4 strokes 34 wide 3.6 loose 2 vary .8 share 1 gather .2 bend .7 seed 34 when mat 0 .7 height 2 colour #5e643c to #838854 by piece rough .7 coat .08 much .92
+gene straw2 strokes 40 wide 3 loose 2 vary .9 share .7 gather .5 bend .4 seed 22 height 1.4 colour #998b69 to #c0b48e by piece much .85
+gene b5 strokes 54 wide 3.4 loose 2 vary .8 share .8 gather .3 bend .5 seed 35 height 2 colour #666c41 to #8f9460 by piece rough .65 coat .1 much .92
+gene b6 strokes 40 wide 3.2 loose 2 vary .8 share .5 gather .5 bend .6 seed 36 height 2 colour #6f7548 to #9a9f6c by piece rough .65 coat .1 much .92
+gene leaf cells 16 dome share .12 vary .5 gather .85 warp 4 9 curve .1 .35 height 2.4 colour #55603a to #767f52 by piece rough .6 much .85
+gene low1 stands height 9 4 curve .46 .16 stain #8a8573 much .7
+gene low2 stands height 40 14 curve .47 .18 stain #a5a290 much .5

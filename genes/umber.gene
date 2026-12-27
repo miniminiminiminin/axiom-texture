@@ -1,0 +1,4 @@
+# Brown earth, burnt.
+from pigment
+ground colour #3c2415 rough 1 soft 1
+gene tone noise 7 oct 5 colour #2f1b10 to #4d2f1c by tone

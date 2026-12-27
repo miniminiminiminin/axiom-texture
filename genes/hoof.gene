@@ -1,0 +1,11 @@
+# Horn: it grows down from the hair, thin threads run down it and uneven rings tell of good and lean months. Under the hair lies a pale waxy rim,
+# the wall below it has a dull gloss, and at the ground it is chipped, scoured and grey with the yard's dust.
+ground colour #1d1712 rough .78 soft .05
+without aged
+gene ringed layers 7 vary .9 warp 4 40 oct 3 curve .15 .75 height .3 stain #7d7063 much .4
+gene lean_ layers 23 vary .8 warp 4 60 oct 2 curve .55 .95 height -.25 stain #93877a much .4
+gene thread noise .9 80 .9 oct 4 gain .66 curve .3 .7 height .15 stain #665a4d much .6
+gene pale noise 9 120 9 oct 4 curve .45 .75 colour #3e342a much .4
+gene top_ is y curve .70 .84 ragged .4 colour #4b3f33 rough .6 much .6
+gene low is y curve .42 .06 ragged .6 colour #5d4c3a rough .95 much .7
+gene chip_ noise 7 oct 6 gain .7 curve .52 .66 when low .35 1 height -1.8 colour #8a7b68 rough .95 much .7

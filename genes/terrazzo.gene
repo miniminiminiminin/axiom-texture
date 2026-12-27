@@ -1,0 +1,25 @@
+# Marble, glass and tile broken small, set in pale cement, ground flat and polished.
+ground colour #b7b0a2 rough .34 soft .5 coat .3 coat_rough .2
+gene paste noise 20 oct 7 gain .65 stain #ffffff to #e2dbce by paste
+gene sand_ cells .9 number curve .6 .9 stain #c4bcae much .7
+gene mott noise 5 oct 6 gain .68 
+gene vein noise 13 oct 5 ridge 1 curve .84 .95
+gene big cells 17 12 16 border seed 31 warp .5 3 curve .055 .07
+gene chipb is big when big.piece .50 .51 colour #cdc9c0 to #a39e95 by mott rough .16 coat .7
+gene chipv is vein when big .5 1 when big.piece .50 .51 colour #7f7a73 much .6
+gene bigg is big when big.piece .86 .87 colour #38473d to #66736a by mott rough .14
+gene bigr is big when big.piece .95 .96 colour #694a3f to #8d7064 by mott rough .16
+gene mid cells 8.5 border seed 32 warp .8 3 curve .08 .10
+gene midw is mid when mid.piece .36 .37 when big .3 0 colour #d3cfc6 to #a8a298 by mott rough .18
+gene mids is mid when mid.piece .58 .59 when big .3 0 colour #57534e to #8a857d by mott rough .18
+gene midr is mid when mid.piece .72 .73 when big .3 0 colour #785447 to #997b6e by mott rough .18
+gene midg is mid when mid.piece .80 .81 when big .3 0 colour #3c5044 to #66756a by mott rough .16
+gene midk is mid when mid.piece .88 .89 when big .3 0 colour #232324 to #3f3e3e by mott rough .16
+gene midb is mid when mid.piece .96 .965 when big .3 0 colour #46586a to #72808c by mott rough .16
+gene fine cells 3.6 border seed 33 curve .10 .13
+gene chipf is fine when fine.piece .5 .51 when big .3 0 when mid .3 0 colour #d6d1c6 to #59544d by fine.piece rough .2
+gene pin cells 2.6 dome share .10 vary .95 curve .2 .6 height -.25 stain #6f6759
+gene side fill when up .75 .4 rough .6 coat .1
+with aged .5
+with scratched .3
+with dust .15

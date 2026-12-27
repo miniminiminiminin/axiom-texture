@@ -1,0 +1,20 @@
+# A plank out of a trunk: rings cut lengthwise, fibres, and the cracks they part along.
+ground colour #997c5e rough .58 soft .4 brushed .5
+relief fibres .82 .17
+gene pale noise 330 32 39 oct 4 stain #ffffff to #968777 by pale
+# A fibre bundle bends round an inclusion. The late growth, open vessels and checks follow that same bend.
+gene curl cells 138 92 48 dome share .56 vary .3 gather .2 warp 2.6 36
+gene flow noise 270 74 49 oct 3 gain .40 near curl 1.5
+gene ring rings 2.7 vary .75 at 0 -35 39 tilt 90 .75 warp 1.4 88 deflect flow 0 7 12
+gene late is ring curve .48 .98 ragged 0 stain #8d755e height .035 much .52
+gene each is ring.piece stain #ffffff to #c9bbaf by each
+gene strand noise 95 2.1 1.65 oct 3 gain .52 deflect flow 0 7 12 ragged 0 stain #fffdfa to #988675 by strand height .16
+gene pore noise 36 1.3 .88 oct 2 deflect flow 0 7 12 curve .67 .86 when late .88 .15 stain #46382d height -.17 much .84
+gene part noise 420 7 5.5 oct 2 deflect flow 0 7 12 ridge 1 gain .23 curve .969 .995 when strand .34 .65 height -.74 colour #261b11
+gene hair noise 180 3.2 2.1 oct 2 deflect flow 0 7 12 ridge 1 curve .971 .995 height -.21 colour #302017 much .51
+gene knot is curl curve .68 .89 ragged .23 colour #483324 rough .72 much .86
+gene eye_ is curl waves 14 curve .55 .98 when curl .61 .78 stain #5a3a2a height -.17 much .55
+gene silvered noise 182 31 54 oct 5 gain .55 curve .03 .92 colour #736e65 rough .54 much .71
+gene worn is silvered curve .12 .78 when strand .62 .28 stain #aca8a1 height -.15 much .66
+gene hand noise 309 54 106 oct 5 gain .6 curve .28 .64 ragged 0 rough .28 coat .19 coat_rough .29
+gene scuff strokes 67 wide .46 way 29 loose .48 vary .66 share .35 when hand .4 .8 colour #d0b993 height -.10 rough .85 much .46

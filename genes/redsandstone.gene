@@ -1,0 +1,24 @@
+# A bluff of the Gobi: soft sandstone of an ancient desert, red and ochre in level beds, fluted from top to foot by the rare rains, hard beds left as thin ledges.
+ground colour #a87264 rough .97 soft 1
+without aged
+gene bed layers 900 vary 1 warp 240 3600 colour #985c4c to #b08a78 by bed.piece
+gene bed2 layers 260 vary 1 warp 130 2300 seed 4 stain #dccabb to #ffffff by bed2.piece
+gene hard is bed2.piece curve .55 .70 when up .97 .8 height 34
+gene pale_ is bed2.piece curve .93 .97 colour #c09a78 much .6
+gene wine is bed2.piece curve .13 .08 colour #92523d much .6
+gene bed3 layers 62 vary 1 warp 40 1500 seed 5 stain #e2d5c9 to #ffffff by bed3.piece
+gene hard3 is bed3.piece curve .3 .7 when up .97 .8 height 16
+gene gully noise 1350 26000 1350 oct 2 ridge 1 gain .45 curve .40 .98 when up .98 .72 height -560
+gene flute noise 470 9000 470 oct 3 ridge 1 gain .5 seed 6 curve .42 .97 when up .985 .72 height -170 stain #e6d3c5 much .5
+gene rill noise 130 2600 130 oct 3 ridge 1 gain .55 seed 7 curve .45 .97 when up .985 .72 height -38
+gene slump noise 1900 1300 1900 oct 5 gain .56 ragged 0 height 330
+gene lump noise 210 130 210 oct 5 gain .6 ragged 0 height 26
+gene crumb noise 60 oct 5 gain .7 ragged 0 height 12 stain #ddccc0 to #ffffff by crumb
+gene fallout cells 420 330 420 plane oct 2 when hard .4 1 height 60
+gene wash run bed2.piece 900 sway .2
+gene dust_ noise 300 oct 7 gain .64 curve .42 .72 colour #c1906b much .4
+gene ledge is up curve .7 .95 colour #a06c5a much .3
+gene low1 stands height 60 22 curve .46 .14 stain #c09c88 much .6
+gene low2 stands height 260 90 curve .47 .16 stain #c9ab98 much .7
+gene high stands height 90 30 curve .56 .9 stain #ffffff
+gene foot is y curve .12 0 colour #bb8a62 much .6

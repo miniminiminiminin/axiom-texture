@@ -1,0 +1,21 @@
+# A track that herds have trodden: bare pale earth beaten hard, hoof upon hoof pressed in it, dust and crumbs in the prints.
+ground colour #a59a88 rough .95 soft 1
+without aged
+gene lie noise 560 oct 4 gain .5 ragged 0 height 10
+gene trod noise 130 oct 5 gain .56 ragged 0 height 13
+gene tone noise 90 oct 7 gain .62 ragged 0 stain #d2cbc0 to #ffffff by tone
+gene dent cells 150 scoop jitter 1 warp 26 80 height 14
+gene dent2 cells 118 scoop jitter 1 warp 22 60 seed 77 height 9
+gene hoofw noise 80 oct 4 ragged 0 curve .35 .62
+gene hoof cells 235 dome share .55 vary 0 gather .1 seed 42 warp 16 60
+gene sole is hoof curve .30 .72 when hoofw 0 1 height -9 stain #f3efe8
+gene toe is hoof curve .62 .78 when hoofw .5 1 height -4 stain #e4dfd6
+gene clod cells 17 dome share .45 vary .7 gather .7 warp 5 13 oct 2 height 3.4 stain #dfd7cb to #ffffff by clod
+gene crumb noise 8 oct 4 gain .74 ragged 0 height 2.6 stain #cac1b4 to #ffffff by crumb
+gene crack noise 70 oct 3 ridge 1 warp 14 40 curve .955 .985 when dent .30 .5 height -1.6 stain #b3a693 much .5
+gene dust_ noise 60 oct 6 curve .48 .70 colour #b0a087 much .4
+gene stone cells 22 dome share .18 vary .8 gather .7 warp 5 14 curve .03 .42 height 4 colour #857c70 to #c4baa8 by piece rough .8
+gene grit cells 8 dome share .3 vary .6 gather .7 warp 2 5 curve .05 .5 height 1.6 colour #8a7f70 to #cbc0ad by piece
+gene chaff strokes 26 wide 3 loose 2 vary .9 share .30 gather .9 bend .4 height 1.1 colour #ab9c76 to #cdc09a by piece much .8
+gene low1 stands height 10 5 curve .46 .16 stain #b1a898 much .55
+gene low2 stands height 46 18 curve .47 .16 stain #c6beb2 much .5

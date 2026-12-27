@@ -1,0 +1,10 @@
+# Foam rubber between two knitted skins, folded over on itself.
+ground colour #141517 rough .72 soft .8 fuzz .02
+gene tone noise 50 oct 4 colour #0c0d0e to #131415 by tone
+gene shark cells 1.35 border flat jitter .55 seed 4 curve .02 .30 height .13
+gene low is shark curve .4 0 stain #6e6e70
+gene knit weave .5 .5 over 1 1 1 height .05
+gene lint_ strokes 5 wide .12 loose 6 bend .8 share .04 gather .9 colour #83817c
+gene cutrim is rim ramp .05 0 colour #2f3032 rough .9
+with aged .15
+with dust .04

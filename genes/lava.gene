@@ -1,0 +1,8 @@
+# Rock that was foam when it froze.
+ground colour #38353a rough .95 soft .9
+gene grit cells 2.2 plane oct 4 gain .66 height .55
+gene in_ stands height 5 1.6 curve .48 .2 stain #6a5f58 much .7
+gene rusty noise 22 oct 7 gain .62 curve .52 .72 colour #5a3a29 much .7
+gene ash noise 9 oct 6 curve .5 .8 colour #77706a much .5
+gene lip stands height 3 .8 curve .55 .9 stain #ffffff colour #807a76 much .3
+with dust .25

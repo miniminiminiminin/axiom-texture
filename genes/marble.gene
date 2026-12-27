@@ -1,0 +1,17 @@
+# Lime mud pressed and heated until it ran: white crystal, and the clay that was in it drawn out into smoky bands with a dark thread in them.
+ground colour #ece9e3 rough .16 soft .3 coat .8 coat_rough .08 deep 1
+gene flow noise 150 26 44 oct 7 gain .56 tilt 30 8 warp 16 60 ridge 1
+gene band is flow curve .78 .97
+gene cloud noise 34 12 18 oct 8 gain .64 tilt 30 8 warp 8 26 curve .36 .74 when band .05 .9 colour #a9acaf to #73787f by cloud much .92
+gene flow2 noise 70 13 22 oct 7 gain .58 tilt 38 8 warp 9 30 ridge 1
+gene band2 is flow2 curve .80 .97 when flow .3 .8
+gene cloud2 noise 18 7 10 oct 7 gain .66 tilt 30 8 curve .40 .72 when band2 .05 .9 colour #9da1a5 much .8
+gene where noise 34 oct 5 curve .38 .62
+gene thread_ is flow curve .94 .975 when where .1 .8 colour #41474f much .9
+gene thread2 is flow2 curve .945 .975 when band2 .2 .8 when where .8 .2 colour #5d636b much .8
+gene net cells 60 20 30 border tilt 30 8 warp 9 30 curve .022 .004 when band .3 .9 colour #5f656d much .45
+gene iron noise 30 oct 6 curve .56 .74 when band .2 .8 colour #ab946f much .45
+gene sugar cells 1.3 number stain #ffffff to #f0eeeb by sugar
+gene broke cells 9 plane oct 6 gain .62 when up .8 .4 height 1.6 rough .85 soft .85 coat 0
+gene break_ noise 1.6 oct 5 gain .7 when up .8 .4 height .5 stain #ffffff to #c9c4ba by break_
+with dust .1

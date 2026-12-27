@@ -1,0 +1,19 @@
+# Shredded packaging pressed into a slab: white milk bottles, and caps of every colour among them.
+ground colour #cfcec8 rough .36 soft .5 deep 1.2
+gene milk noise 26 oct 6 warp 5 20 stain #ffffff to #dcdad2 by milk
+gene shard cells 8 6 8 number warp 1.4 5 stain #ffffff to #e3e1da by shard
+gene grey cells 9 7 9 number warp 1.4 5 seed 11 curve .885 .89 colour #7b7f82 deep 0
+gene navy cells 11 8 11 number warp 1.4 5 seed 12 curve .925 .93 colour #243d6b deep 0
+gene red cells 10 7 9 number warp 1.4 5 seed 13 curve .945 .95 colour #a5372a deep 0
+gene sky_ cells 7 6 7 number warp 1.2 4 seed 14 curve .945 .95 colour #6b93b0 deep .5
+gene green cells 8 6 8 number warp 1.2 4 seed 15 curve .955 .96 colour #48704e deep 0
+gene sun cells 7 5 7 number warp 1.2 4 seed 16 curve .96 .965 colour #c79a3a deep .4
+gene black cells 8 6 7 number warp 1.4 4 seed 17 curve .95 .955 colour #242528 deep 0
+gene small cells 3.2 number warp .6 2 seed 18 curve .972 .977 colour #35507d deep 0
+gene small2 cells 2.8 number warp .6 2 seed 19 curve .978 .983 colour #a8482f deep 0
+gene small3 cells 2.4 number seed 20 curve .98 .985 colour #3b3c3e deep 0
+gene sheen noise 34 oct 5 curve .4 .7 rough .24 much .8
+gene sawn strokes 50 wide .5 way 0 loose .04 share .9 when up .75 .4 height -.06 rough .6
+gene pin cells 3 dome share .12 vary .9 curve .1 .6 height -.25
+with scratched .5
+with dust .3

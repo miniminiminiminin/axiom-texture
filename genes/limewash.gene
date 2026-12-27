@@ -1,0 +1,10 @@
+# A wall limed every spring for a hundred years: coat on coat, cracked, and let go where the damp came up.
+ground colour #c4bcae rough .97 soft 1
+gene trowel noise 120 oct 5 height 5
+gene coat_ noise 60 oct 8 gain .62 steps 4 .4 curve .35 .7 height 1.6
+gene each is coat_.piece stain #ffffff to #ddd3c3 by each
+gene fallen noise 90 oct 8 gain .6 curve .64 .655 colour #8c7159 height -3.5
+gene sand noise 2 oct 4 when fallen .4 .9 height 1 stain #ffffff to #a18c78 by sand
+gene craze split 60 60 60 deep 7 loose .8 wide .6 warp 8 40 height -.8 stain #5b5146
+gene damp noise 160 oct 6 curve .48 .7 stain #bdb09d much .7
+with dust .4

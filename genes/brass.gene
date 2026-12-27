@@ -1,0 +1,15 @@
+# Yellow metal, handled: bright where it rubs, brown where it does not.
+ground colour #ab8a4e rough .36 metal 1
+gene tone noise 44 oct 5 colour #8f7343 to #bd9f62 by tone much .8
+gene brown noise 30 oct 6 curve .32 .60 colour #6a5230 rough .5 metal .75 much .8
+gene dark noise 14 oct 6 curve .52 .76 colour #3b3022 rough .65 metal .45 much .75
+gene hand noise 26 oct 7 gain .62 curve .50 .60 colour #7d6236 rough .46 much .6
+gene spot cells 5 dome vary .95 share .30 curve .1 .6 colour #40331f rough .7 metal .3 much .7
+gene pit cells 1.6 dome vary .95 share .12 curve .1 .6 height -.08 stain #6d5a40
+gene green noise 20 oct 6 curve .66 .76 colour #6b8377 rough .95 metal 0 much .6
+gene dent noise 26 oct 3 height .5
+gene low stands height 4 .3 ramp .52 .3 colour #3a2e1e rough .7 metal .5 much .6
+gene bright is edge ramp .1 .6 colour #c9ab6c rough .25 metal 1 much .7
+gene wipe strokes 34 wide .9 way 25 loose .5 share .35 vary .7 rough .28 colour #b7985a much .35
+with scratched 1.4
+with dust .25

@@ -1,0 +1,7 @@
+# A stone the river has rolled: one of many rocks, all worn to the same skin.
+ground colour #8b867f rough .5 soft .6
+gene tone noise 14 oct 6 stain #ffffff to #9f988d by tone
+gene fleck cells .9 number curve .6 .95 colour #57534f much .4
+gene skin noise 1.6 oct 4 height .07
+gene pock cells 1.6 dome vary .8 share .25 curve 0 .5 height -.12 stain #7f776d
+gene dust_ noise 9 oct 5 curve .45 .75 when up .6 .9 colour #a59d92 rough .8 much .4

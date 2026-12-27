@@ -1,0 +1,8 @@
+# Rolled, then drawn along a belt.
+ground colour #a5a3a0 rough .30 metal 1 brushed -.8
+gene belt strokes 46 wide .10 way 90 loose .012 vary .4 share .98 height -.005 stain #8f8d8a rough .42 much .7
+gene belt2 strokes 22 wide .08 way 90 loose .02 vary .6 share .98 seed 7 rough .26 much .6
+gene tone noise 3 90 200 oct 6 gain .7 stain #ffffff to #a9a7a4 by tone
+gene hand noise 32 oct 5 curve .55 .75 rough .48 stain #d6d2cc much .5
+with scratched .5
+with dust .12

@@ -1,0 +1,9 @@
+# Ash and iron glaze, dark where it is thin, green where it pooled.
+ground colour #4c402c rough .45 soft .4 coat 1 coat_rough .10
+gene pool noise 24 oct 4 colour #6c6a4c to #392b1d by pool
+gene ring_ layers 6 vary 1 warp 1.2 24 stain #ffffff to #62584a by ring_.piece height .15
+gene hare strokes 9 wide .35 way 90 loose .1 share .9 stain #a99b83 much .5
+gene rim_ is y ramp .90 .99 colour #765031 much .85
+gene pin cells 1.6 dome share .2 vary .8 curve .2 .6 height -.12 stain #26211c
+gene foot is y ramp .16 .13 colour #876b4f rough .95 soft .9 coat 0
+with dust .25

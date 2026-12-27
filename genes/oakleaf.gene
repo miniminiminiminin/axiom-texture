@@ -1,0 +1,11 @@
+# A leaf in November: the sap went back, the brown stayed, and it curled as it dried.
+ground colour #6e4424 rough .82 soft .8 through .22
+gene tone noise 26 oct 7 gain .62 colour #45260f to #95602b by tone
+gene crisp noise 13 oct 5 height 2.2
+gene mid is off ramp .05 .015 colour #85633b height .35
+gene side_ wave 17 folded tilt -48 warp 1.6 16 curve .965 .995 when off .02 .10 when off 1 .7 height .22 colour #7d5930 much .6
+gene quilt wave 17 folded tilt -48 warp 1.6 16 when off .02 .3 height .9
+gene net split 3 3 3 folded deep 6 loose .8 wide .22 warp .8 3 stain #6b5038 height .10 much .7
+gene spot cells 7 dome share .5 vary .9 oct 2 curve .1 .5 colour #2c1a0e much .75
+gene blotch noise 18 oct 7 gain .65 curve .52 .66 colour #38200f much .7
+gene edge_ is off ramp .72 1 stain #6d5038 much .8

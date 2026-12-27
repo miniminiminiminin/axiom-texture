@@ -1,0 +1,23 @@
+# Dry grassland between its tufts: crumbling grey-brown soil, last year's blades broken, matted flat and bleached, small stones.
+ground colour #9c8e79 rough .95 soft 1
+without aged
+gene lie noise 520 oct 4 gain .5 ragged 0 height 12
+gene hump noise 150 oct 5 gain .56 ragged 0 height 17
+gene soil noise 60 oct 7 gain .66 ragged 0 stain #c9c4bc to #ffffff by soil height 4
+gene clod cells 13 dome share .7 vary .7 gather .3 warp 4 11 oct 2 height 2.4 stain #c2bcb2 to #ffffff by clod
+gene crumb noise 6 oct 3 gain .75 ragged 0 height 1.6 stain #b5aea4 to #ffffff by crumb
+gene pale noise 95 oct 6 curve .5 .72 stain #e9e2d6 much .5
+gene stone cells 21 dome share .22 vary .8 gather .6 warp 5 14 curve .02 .40 height 4.6 colour #7a7369 to #c0b7a8 by piece rough .75
+gene grit cells 8 dome share .35 vary .6 gather .7 warp 2 5 curve .05 .5 height 1.8 colour #857b6e to #cbc1b0 by piece
+gene mat noise 62 oct 5 gain .66 curve .34 .62
+gene dust1 strokes 22 wide 3 loose 2 vary .9 share 1 gather .2 bend .3 seed 20 height .9 colour #85775f to #ab9d82 by piece much .8
+gene old strokes 40 wide 3.4 loose 2 vary .9 share 1 gather .2 bend .4 seed 21 when mat .05 .6 height 1.2 colour #8d7f66 to #aa9b7e by piece much .85
+gene old2 strokes 30 wide 3.2 loose 2 vary .9 share 1 gather .2 bend .5 seed 22 when mat .05 .6 height 1.2 colour #938468 to #b5a585 by piece much .85
+gene mid strokes 52 wide 3.4 loose 2 vary .9 share 1 gather .3 bend .4 seed 23 when mat .1 .7 height 1.3 colour #9c8b68 to #bfae89 by piece much .88
+gene mid2 strokes 36 wide 3.2 loose 2 vary .9 share 1 gather .3 bend .5 seed 24 when mat .1 .8 height 1.3 colour #97896c to #c6b692 by piece much .88
+gene mid3 strokes 26 wide 3 loose 2 vary .9 share 1 gather .3 bend .4 seed 28 when mat .1 .8 height 1.2 colour #a09070 to #c9ba98 by piece much .88
+gene top strokes 74 wide 3.2 loose 2 vary .9 share .8 gather .5 bend .35 seed 25 when mat .2 .8 height 1.6 colour #a8976f to #d2c4a0 by piece rough .85 much .9
+gene top2 strokes 44 wide 3 loose 2 vary .9 share .7 gather .6 bend .4 seed 26 height 1.6 colour #ab9b74 to #d9cca9 by piece rough .85 much .9
+gene green strokes 40 wide 3 loose 2 vary .9 share .20 gather .8 bend .5 seed 27 height 1.6 colour #7c7f58 to #98976c by piece much .8
+gene low1 stands height 9 4 curve .46 .16 stain #9a8d7c much .7
+gene low2 stands height 40 14 curve .47 .18 stain #b3a896 much .5

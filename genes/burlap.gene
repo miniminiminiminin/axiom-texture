@@ -1,0 +1,9 @@
+# Jute, thick and thin in one thread, woven so open that light comes through.
+ground colour #ab9a80 rough .9 soft 1 fuzz .25 through .12
+gene cloth weave 1.7 1.7 over 1 1 1 vary .6 twist 1 warp .9 8 height 1.1
+gene dye is cloth.piece stain #ffffff to #a8977d by dye
+gene slub noise 14 1.7 1 flat oct 3 stain #ffffff to #bfae92 by slub height .3
+gene fibre strokes 5 wide .12 loose 5 bend 3 share .8 gather .4 stain #dfd3bc height .14 much .7
+gene deep is cloth ramp .45 .05 stain #4a3d2f
+gene gap is cloth ramp .10 .03 hole 1
+with frayed

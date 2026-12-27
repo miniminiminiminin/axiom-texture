@@ -1,0 +1,12 @@
+# Lime that a hot spring laid down skin by skin over reeds and moss; they rotted, and their holes stayed in rows.
+ground colour #c9b89b rough .9 soft .9
+gene bed layers 13 vary .9 warp 7 45
+gene tone is bed.piece stain #ffffff to #b39b7c by tone
+gene fine_ layers 2.2 vary 1 warp 5 30 stain #ffffff to #bda988 by fine_.piece much .8
+gene cloud noise 45 oct 7 gain .6 curve .4 .75 colour #e6dbc4 much .6
+gene in_ stands height 9 3 curve .47 .15 colour #7a6245 much .7
+gene in2 stands height 3 1 curve .46 .15 stain #8b7759 much .7
+gene crust noise 5 oct 6 curve .5 .7 when in_ 0 .6 colour #ded0b4 much .5
+gene ochre noise 26 oct 6 curve .52 .70 colour #b08d5f much .5
+gene break_ cells 2.4 plane oct 3 height .35
+with dust .2

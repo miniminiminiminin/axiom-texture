@@ -1,0 +1,11 @@
+# Red clay on a wheel: the potter's fingers left a groove at every turn, and lime came out as it dried.
+ground colour #a56a4d rough .85 soft .85
+relief pits .52 .16
+gene fire noise 50 oct 4 stain #ffffff to #978074 by fire
+gene turn_ layers 4.2 vary 1 warp .6 30 curve 0 1 height .22
+gene fine strokes 30 wide .25 way 0 loose .02 share .9 height -.06 stain #a69287 much .6
+gene sand noise 1.1 oct 3 height .10
+gene grog cells 2.6 dome share .2 vary .8 curve .2 .5 colour #c59d81 much .5
+gene lime noise 26 oct 6 curve .55 .78 colour #cbb8a5 much .55
+gene smoke noise 45 oct 4 curve .55 .8 stain #524540 much .6
+with dust .3

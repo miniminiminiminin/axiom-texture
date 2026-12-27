@@ -1,0 +1,10 @@
+# The flesh side of a hide, buffed to a nap that keeps the mark of a finger.
+ground colour #5a534c rough .95 soft 1 fuzz .3
+gene tone noise 60 oct 5 stain #ffffff to #c4bbb2 by tone
+gene nap noise 26 9 26 oct 5 gain .55 warp 6 24 curve .40 .62 stain #a59c94 much .75
+gene stroke_ strokes 26 wide 3.2 way 60 loose .7 share .35 gather .3 bend .08 stain #d9d2ca to #9c948c by stroke_.piece much .9
+gene fine noise .7 oct 4 gain .75 stain #ffffff to #8b847d by fine height .10
+gene hide_ noise 9 oct 4 height .3
+gene cutrim is rim ramp .06 0 colour #7a6f64
+with aged .5
+with dust .06

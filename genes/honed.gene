@@ -1,0 +1,10 @@
+# Dark basalt sawn and honed flat, its gas holes left open.
+ground colour #46474a rough .58 soft .6
+gene tone noise 60 oct 7 gain .62 stain #ffffff to #c9c7c5 by tone
+gene grain_ cells .9 number stain #ffffff to #b5b5b8 by grain_
+gene fel cells 1.7 number curve .90 .93 colour #6f7073 much .7
+gene vug cells 6 dome share .3 vary .97 gather .9 warp 1 4 curve .1 .5 height -1.3 stain #55524e
+gene pin cells 2 dome share .25 vary .95 gather .9 curve .1 .5 height -.45 stain #6b6965
+gene saw strokes 120 wide .8 way 90 loose .02 share .7 rough .6 much .5
+gene hand noise 40 oct 5 curve .52 .7 rough .42 stain #b5b1ac much .6
+with dust .2

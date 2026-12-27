@@ -1,0 +1,10 @@
+# Brown paper, folded, kept and unfolded: fibres, dents, and the lines it was folded along.
+ground colour #bfa379 rough .85 soft .8
+gene pulp noise 7 oct 5 stain #ffffff to #cbbfab by pulp
+gene fibre strokes 4 wide .14 loose 6 bend 2 share .8 stain #8e7d67 to #dad0c0 by fibre.piece much .4
+gene cloud noise 50 oct 5 curve .4 .8 stain #bbaa92 much .6
+gene crease split 28 28 28 flat deep 4 loose .7 wide .9 warp 3 30 height .22
+gene white is crease curve .5 1 colour #dac7a5 much .4
+gene dent noise 22 oct 4 height .7
+gene bleach is rim ramp .8 0 stain #9c8c76 much .5
+with dust .25

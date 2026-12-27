@@ -1,0 +1,28 @@
+# A bench under its third coat of paint. The wood went grey and its winters stand out; the paint let go along the grain, piece by piece.
+ground colour #8d8072 rough .85 soft .85
+gene pale noise 160 18 18 oct 3 stain #ffffff to #a5988a by pale
+gene ring rings 3.2 vary .9 at 0 -62 16 tilt 90 2 warp 5 70
+gene late is ring curve .3 .95 height .36 stain #8b7967 much .9
+gene edge_ is ring ramp .86 1 height .12 stain #564638 much .85
+gene each is ring.piece stain #ffffff to #bdae9d by each
+gene silver noise 90 26 40 oct 6 curve .42 .66 colour #97928a much .5
+gene brown noise 70 24 34 oct 6 curve .48 .70 colour #67503c much .6
+gene fibre strokes 26 wide .22 way 0 loose .03 vary .6 share .95 height -.10 stain #6d5e50 much .8
+gene part noise 340 3.4 3.4 oct 2 ridge 1 gain .4 curve .972 .994 height -1.5 colour #1c150f
+gene hair noise 90 2 2 oct 2 ridge 1 curve .94 .99 height -.4 colour #2a2019 much .85
+gene hold noise 190 60 80 oct 8 gain .6 curve .33 .56
+gene rest noise 60 7 9 oct 7 gain .62 curve .46 .56 when hold .12 .5 when late .75 .3 colour #b9ad98 rough .9 height .05 much .75
+gene prime noise 70 16 22 oct 8 gain .62 curve .465 .48 when hold .3 .55 colour #c9bea9 rough .85 soft .9 height .15
+gene lot cells 11 4.2 5 number warp 1.4 6
+gene thin noise 46 14 20 oct 6 curve .44 .62
+gene lost is lot curve .62 .64 when thin .15 .5
+gene top fill when prime .75 .95 when lost .6 .4 when hold .35 .6 colour #93a59b rough .62 soft .6 height .22
+gene hue noise 60 oct 5 when top .5 .9 stain #ffffff to #c9c6ae by hue
+gene craze split 9 4 6 deep 6 loose .3 wide .16 warp 1 7 when top .5 1 height -.24 stain #4b4a42
+gene lip stands top 1.6 .5 curve .56 .85 when top .5 .9 height .28 stain #f2efe2
+gene under stands top 2.4 .5 curve .42 .12 when top .5 .2 stain #6b5c4c much .55
+gene scuff strokes 34 wide .5 way 10 loose .8 share .3 vary .8 when top .5 .9 colour #c9c0ab much .6
+gene ringed noise 34 oct 3 ridge 1 warp 8 30 curve .93 .98 stain #6a5a4b much .5
+gene drop_ cells 9 dome share .035 vary .95 curve .1 .2 colour #d2cbbb rough .6 height .12
+with grimy .45
+with dust .35

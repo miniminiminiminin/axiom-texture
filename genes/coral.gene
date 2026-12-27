@@ -1,0 +1,7 @@
+# A coral skeleton: lime laid down by polyps, every one its own cup.
+ground colour #d9cfba rough .85 soft .9 deep 1.2
+gene cup cells 1.5 dome vary .3 share .95 gather 0 height .30
+gene hole cells 1.5 dome vary .3 share .95 gather 0 curve .62 .86 height -.75 colour #6d5d45 much .75 seed 0
+gene tip is y ramp .45 .95 colour #f3eee0 much .7
+gene root is y ramp .35 .05 colour #94805f much .7
+gene age noise 19 oct 6 curve .5 .7 stain #b9a684 much .6

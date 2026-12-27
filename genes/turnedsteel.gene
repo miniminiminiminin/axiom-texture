@@ -1,0 +1,12 @@
+# Stainless steel off a lathe: a groove for every turn of the work, a bloom of heat, fingers and oil on it since.
+ground colour #a9a7a4 rough .30 metal 1
+gene tool rings .42 vary .8 when up .75 .95 height .012 rough .24 much .8
+gene tool2 layers .42 vary .8 when up .85 .55 height .012 rough .36 much .8
+gene tone noise 26 oct 6 gain .64 stain #ffffff to #a09b95 by tone
+gene hand noise 15 oct 7 gain .66 curve .50 .62 rough .46 stain #d3cdc4 much .7
+gene low stands height 2.5 .3 curve .44 .14 colour #3a3835 rough .7 metal .5 much .75
+gene bright is edge curve .35 .9 colour #cfcdca rough .22 much .7
+gene heat noise 34 oct 3 curve .60 .85 film 60 much .8
+gene spot cells 6 dome vary .95 share .10 curve .1 .5 colour #6e6761 rough .6 metal .6 much .5
+with scratched .7
+with dust .2

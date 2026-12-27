@@ -1,0 +1,5 @@
+# One crystal of salt, crushed.
+clear 1.544 1 1 1
+ground colour #e2e4e4 rough .06 soft .2
+gene side cells 1.8 plane oct 2 height .7
+gene milk noise 2.2 oct 4 curve .42 .68 through .2 rough .4

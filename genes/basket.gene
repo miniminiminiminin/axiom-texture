@@ -1,0 +1,13 @@
+# Straw in a rope, wound round itself and sewn to its last turn.
+ground colour #987048 rough .7 soft .7
+gene rope layers 8.6 coil 8.6
+gene round_ is rope ramp 0 .5 power .5
+gene round2 is rope ramp 1 .5 power .5
+gene body_ is round_ when round2 0 1 height 4.2
+gene gap is rope ramp .10 0 stain #231a14
+gene gap2 is rope ramp .90 1 stain #231a14
+gene stitch wave 5.4 coil 8.6 warp .8 9 power .6 height 1.3 stain #6d5846 to #ffffff by stitch
+gene each cells 5.4 40 40 coil 8.6 number stain #ffffff to #a68f78 by each
+gene fibre strokes 7 coil 8.6 wide .22 way 78 loose .15 share .95 height -.12 stain #6a5645 much .7
+gene tone noise 40 oct 4 stain #ffffff to #8b7866 by tone
+with dust .45

@@ -1,0 +1,7 @@
+# Black sheet, bloomed grey, scuffed where it was dragged.
+ground colour #17181a rough .55 soft .6
+gene bloom noise 40 oct 6 curve .45 .85 colour #2b2c2e rough .75 much .7
+gene skin cells .9 border curve .0 .3 height .04
+gene bump noise 9 oct 4 height .3
+gene scuff strokes 18 wide .5 way 30 loose .8 share .3 vary .8 colour #55565a rough .9 much .4
+with dust .3

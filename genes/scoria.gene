@@ -1,0 +1,7 @@
+# Cinder: the same froth, but of a black lava, full of iron that rusted where the gas was hottest.
+ground colour #231f20 rough .8 soft .8
+gene grit noise 1.4 oct 4 gain .72 height .35
+gene glass_ noise 9 oct 5 curve .5 .66 rough .34 colour #1a181b much .8
+gene red noise 26 oct 6 curve .52 .70 colour #4b2b20 rough .95 much .8
+gene ash noise 7 oct 6 gain .65 curve .5 .8 when up .6 .95 colour #5d554d rough .95 much .4
+without aged

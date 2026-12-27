@@ -1,0 +1,6 @@
+# Rock that cooled slowly: grains of white, grey and black, grown into each other.
+from pebble
+relief facets .60 .13
+gene pale cells 1.7 number curve .45 .5 colour #c5bfb4 much .85
+gene black cells 1.4 number seed 9 curve .80 .84 colour #2d2b2a much .9
+gene rose cells 2.2 number seed 4 curve .84 .88 colour #b08d78 much .7

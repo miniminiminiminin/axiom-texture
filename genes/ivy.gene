@@ -1,0 +1,8 @@
+from oakleaf
+ground colour #416927 rough .4 soft .3 through .45 coat .4 coat_rough .3
+gene tone noise 26 oct 4 colour #375e21 to #80a044 by tone
+gene mid is off ramp .06 .02 colour #aabd72 height .4
+gene side_ wave 12 flat tilt 50 curve .92 .99 when off .02 .1 height .2 colour #90ac5c much .7
+gene net fill much 0
+gene spot fill much 0
+gene edge_ fill much 0

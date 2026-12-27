@@ -1,0 +1,15 @@
+# A tree outgrows its skin: old cork parts into long plates, and every plate is a stack of thin years that flake off one by one.
+ground colour #6a5b4e rough .95 soft .9
+gene fibre cells 1.6 1.6 12 plane oct 4 gain .66 height .6
+gene year layers 1.5 vary 1 warp 3 18 stain #ffffff to #a4917f by year.piece
+gene hue noise 30 20 60 oct 7 gain .62 stain #ffffff to #98826f by hue
+gene deep_ stands height 9 3.4 curve .46 .16 colour #21150e much .92
+gene deeper stands height 4 1.5 curve .44 .14 stain #5b4231 much .7
+gene red noise 12 12 30 oct 6 curve .5 .66 when deep_ .15 .7 colour #6b4128 much .7
+gene pale stands height 7 2.2 curve .54 .82 colour #8f867b much .55
+gene split_ split 14 14 30 deep 5 loose .9 wide .35 warp 1.5 9 height -.8 colour #1d130d much .8
+gene weather noise 26 26 60 oct 8 gain .72 curve .47 .58 when deep_ .6 .1 colour #8d8a80 much .7
+gene rust_ noise 17 17 34 oct 8 gain .72 seed 5 curve .53 .62 when deep_ .7 .2 colour #7a4a2c much .6
+gene algae noise 40 oct 8 gain .72 seed 8 curve .56 .66 when deep_ .8 .2 colour #5d6338 much .5
+gene soot noise 21 oct 8 gain .72 seed 3 curve .55 .63 colour #2c241e much .55
+with lichened .8

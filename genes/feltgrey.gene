@@ -1,0 +1,10 @@
+# Wool felted grey out of black and white fleece, cut to a slab with a blade.
+ground colour #6a6c70 rough .95 soft 1 fuzz .35
+gene lump noise 9 oct 4 height .55
+gene mix noise 1.5 oct 4 gain .74 curve .22 .78 stain #45464a to #ffffff by mix
+gene dark_ strokes 6 wide .16 loose 6 bend 3 share 1 gather 0 stain #3c3d40 much .8
+gene pale_ strokes 7 wide .13 loose 6 bend 3 share 1 gather .2 seed 5 colour #b4b5b6 much .6 height .06
+gene pale2 strokes 4 wide .12 loose 6 bend 3 share 1 gather 0 seed 9 colour #a5a7a9 much .45 height .05
+gene cut_ layers 1.9 vary 1 warp 1.4 7 when up .75 .35 height .35 stain #ffffff to #a0a0a0 by cut_.piece
+gene fluff noise 2.2 oct 3 height .22
+without aged

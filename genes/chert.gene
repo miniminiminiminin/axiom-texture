@@ -1,0 +1,5 @@
+# Rock laid down in bands, one vein through some of it.
+from pebble
+gene band layers 5 vary 1 tilt 35 40 warp 2 12 colour #6f5f4d to #a08a6c by band.piece much .8
+gene where noise 40 oct 1 seed 4 curve .50 .52
+gene vein noise 19 oct 2 ridge 1 curve .965 .985 when where 0 1 colour #d2ccc0 much .8

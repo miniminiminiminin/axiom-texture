@@ -1,0 +1,10 @@
+# A workbench top after fifty years: greyed, oiled, dented, dark where hands and tins were.
+from timber
+ground colour #906a4f rough .55 soft .45 coat .25 coat_rough .42 brushed .4
+gene grey noise 90 30 60 oct 5 curve .35 .7 colour #74685c much .45
+gene oil noise 60 oct 5 curve .50 .72 stain #51453c much .85
+gene ringed noise 34 oct 3 ridge 1 warp 8 30 curve .93 .98 stain #63554c much .5
+gene dents cells 26 dome share .35 vary .8 curve 0 .6 height -.35
+gene knife strokes 60 wide .3 way 65 loose 1.4 share .16 vary .7 height -.3 stain #362c25
+with grimy .6
+with dust .45

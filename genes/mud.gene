@@ -1,0 +1,15 @@
+# River mud that dried in the sun: it shrank and tore into plates, their rims curled up, and the skin of each plate crazed once more, finer.
+ground colour #7d7060 rough .92 soft .45
+without aged
+gene lie noise 170 oct 5 gain .5 ragged 0 height 4
+gene tone noise 80 oct 7 gain .64 stain #cfc3b2 to #ffffff by tone
+gene damp noise 110 oct 5 seed 4 curve .46 .70
+gene plate grow 74 cracks wide 3.4 vary .7 wider damp 1.7 curve .62 .30 height 9 stain #dcd3c6 to #ffffff by piece
+gene near_ blur plate 16 curve .97 .72 height 3.4
+gene craze grow 15 cracks wide .7 vary .7 avoid near_ .6 when plate .9 1 when damp .9 .3 height -.9 colour #51463a much .75
+gene silt noise 3 oct 7 gain .72 height .6 stain #d5cbbd to #ffffff by silt
+gene sand grow 2.2 spots vary 1 jitter 2 near silt .5 when damp .7 .2 when plate .8 1 curve .60 .98 height .2 stain #e9dfcf much .5
+gene bleached is near_ curve .2 .9 when plate .5 1 colour #a79c8a much .5
+gene wet_ is damp curve .2 .9 stain #8f8374 rough .62 much .8
+gene gap is plate curve .5 .05 colour #2f261d rough .95 much .93
+gene crumb noise 5 oct 5 gain .7 when gap .3 .9 height 1.6

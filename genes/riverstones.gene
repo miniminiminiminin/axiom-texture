@@ -1,0 +1,24 @@
+# The edge of a mountain river: cobbles rolled round and laid close, wet, every one out of another rock, with gravel and sand between.
+ground colour #6f6557 rough .6 soft 1 coat .35 coat_rough .25
+without aged
+gene lie noise 600 oct 3 gain .5 ragged 0 height 8
+gene grain noise 9 oct 4 gain .7 ragged 0 height 2 stain #b8b0a2 to #ffffff by grain
+gene big cells 205 dome share .72 vary .35 gather 0 jitter .85 warp 36 150 oct 1 curve 0 .72 height 21
+gene f1 is big curve .06 0
+gene mid cells 128 dome share 1 vary .15 gather 0 jitter .8 warp 24 90 oct 1 when f1 0 1 curve 0 .7 height 15
+gene f2 is mid curve .05 0 when f1 0 1
+gene mid2 cells 88 dome share 1 vary .15 gather 0 jitter .8 warp 16 60 oct 1 when f2 0 1 curve 0 .7 height 11
+gene f3 is mid2 curve .05 0 when f2 0 1
+gene small cells 48 dome share 1 vary .2 gather 0 jitter .8 warp 9 30 oct 1 when f3 0 1 curve 0 .7 height 7
+gene f4 is small curve .05 0 when f3 0 1
+gene tiny cells 24 dome share 1 vary .3 gather 0 warp 5 14 oct 1 when f4 0 1 curve 0 .7 height 3.6 colour #57524a to #a89d8e by piece much .95
+gene cb is big curve .03 .10 colour #55554f to #8d867a by big.piece rough .32 coat .6 coat_rough .12
+gene cm is mid curve .03 .10 colour #5a5751 to #9d9285 by mid.piece rough .32 coat .6 coat_rough .12
+gene cn is mid2 curve .03 .10 colour #4d4f4e to #a69c8c by mid2.piece rough .32 coat .6 coat_rough .12
+gene cs is small curve .04 .12 colour #504d47 to #b0a593 by small.piece rough .35 coat .5 coat_rough .14
+gene red is mid.piece curve .86 .90 when mid .05 .15 stain #dfb3a0 much .8
+gene green is big.piece curve .16 .10 when big .05 .15 stain #bccab6 much .6
+gene vein noise 130 oct 3 ridge 1 curve .95 .985 when big .1 .3 when big.piece .55 .60 colour #c9c4b8 much .8
+gene speck cells 5 number curve .3 .9 stain #ffffff to #c4beb6 by speck much .7
+gene low1 stands height 14 6 curve .46 .14 stain #6b6255 much .75
+gene low2 stands height 50 18 curve .47 .16 stain #a0968a much .5

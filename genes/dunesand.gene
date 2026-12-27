@@ -1,0 +1,10 @@
+# Sand of a dune, grain by grain: coarse dark ones gathered in streaks, fine pale sand between.
+ground colour #cdb68f rough .95 soft 1
+without aged
+gene lie noise 800 oct 3 gain .45 ragged 0 height 10
+gene streak noise 340 90 340 flat oct 5 gain .62 ragged 0 curve .46 .72
+gene coarse noise 4 oct 2 gain .8 ragged 0 when streak .1 .9 curve .35 .75 stain #c2ae90 much .6 height .8
+gene small noise 26 200 26 flat oct 3 ragged 0 height 1.2
+gene tone noise 60 260 60 oct 6 gain .6 ragged 0 stain #e6ddcd to #ffffff by tone
+gene grain noise 5 oct 3 gain .8 ragged 0 height .8 stain #d9ccb8 to #ffffff by grain
+gene fleck cells 6 dome share .22 vary .6 gather .5 curve .1 .6 colour #96805c to #e6d6b8 by piece much .55

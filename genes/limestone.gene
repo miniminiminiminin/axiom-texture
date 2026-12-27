@@ -1,0 +1,10 @@
+# Lime mud full of shells, sawn to a block and handled.
+ground colour #b9b1a2 rough .85 soft .9 deep .4
+gene tone noise 50 14 50 oct 7 gain .6 stain #ffffff to #dbd2c2 by tone
+gene oolite cells 1.2 dome share .8 vary .4 gather .2 stain #ffffff to #dad1c1 by oolite.piece height .06
+gene bit cells 7 4 7 facet warp 1.5 5 curve .78 .86 colour #d8cfbc much .7
+gene vug cells 5 3 5 dome share .25 vary .95 warp 1 4 oct 2 curve .1 .6 height -1.1 stain #8a7d68
+gene pin cells 1.6 dome share .3 vary .9 curve .1 .6 height -.35 stain #a89b85
+gene sawn strokes 80 wide .5 way 5 loose .03 share .8 height -.05
+gene stain_ noise 30 oct 6 curve .55 .75 stain #c9b493 much .7
+with dust .15

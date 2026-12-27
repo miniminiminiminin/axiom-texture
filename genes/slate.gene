@@ -1,0 +1,19 @@
+# Welsh slate: mud pressed until it splits in sheets. The top is where it was split, the sides where it was broken; iron ran along the cracks.
+ground colour #282d34 rough .52 soft .55
+gene bed noise 90 30 60 oct 7 gain .58 colour #1c2026 to #343a42 by bed much .9
+gene sheets noise 54 16 38 oct 8 gain .66 warp 6 40 steps 5 .04 when up .72 .9 height .62
+gene lie noise 70 2.4 2.0 oct 5 gain .62 when up .7 .9 height .16
+gene sheet2 noise 17 6 12 oct 7 gain .68 steps 4 0 when up .72 .9 height .20
+gene silk noise 1.6 .8 1.2 oct 4 gain .7 when up .6 .9 height .07
+gene leaf layers 1.7 vary 1 warp 1.6 14 when up .80 .55 when y .80 .66 height .4 stain #ffffff to #8d9094 by leaf.piece
+gene torn noise 5 1.2 5 oct 6 gain .66 when up .80 .5 when y .80 .66 height .9
+gene mica cells .7 number when up .5 .9 curve .90 .97 rough .22 stain #ffffff to #ffffff by mica much .9
+gene where noise 46 oct 5 curve .46 .66
+gene rub is where when up .8 .95 rough .40 stain #d9dce0 much .5
+gene low is sheets curve .52 .30
+gene iron noise 20 oct 6 gain .62 curve .52 .70
+gene seep is iron when low .1 .8 colour #5a4230 rough .85 much .55
+gene pale is sheet2 curve .58 .80 when up .8 .95 colour #5c6269 much .35
+gene knocks strokes 24 wide .28 way 30 loose 1.2 share .12 vary .9 when up .85 .97 colour #7d8186 rough .8 height -.05 much .7
+gene hairline strokes 60 wide .12 way 20 loose .8 share .22 vary .7 when up .85 .97 colour #6b7076 much .7
+with dust .15

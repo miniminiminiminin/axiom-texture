@@ -1,0 +1,9 @@
+# Flat ribbons of black fibre in clear resin: each way it is woven shines at its own angle.
+ground colour #1a1b1d rough .38 soft .2 brushed .85 coat .8 coat_rough .14
+gene cloth weave 3.4 3.4 over 2 2 1 vary .03 height .30
+gene way_ is cloth.piece curve .48 .52 brushed -.85
+gene fibre strokes 7 wide .10 way 0 loose .01 share .9 when way_ .6 .4 stain #828486
+gene fibre2 strokes 7 wide .10 way 90 loose .01 share .9 when way_ .4 .6 stain #828486
+gene deep is cloth ramp .35 .05 stain #313233
+with scratched .4
+with dust .2

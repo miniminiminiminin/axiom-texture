@@ -1,0 +1,5 @@
+# The same bench where hands and elbows were: hardly any paint left, the wood oiled and dark.
+from flakebench
+gene hold noise 190 60 80 oct 8 gain .6 curve .46 .68
+gene oil noise 80 30 50 oct 6 curve .42 .68 stain #8a7560 much .8
+gene ink cells 60 dome share .3 vary .8 warp 6 20 oct 2 curve .02 .10 stain #5d5a63 much .5

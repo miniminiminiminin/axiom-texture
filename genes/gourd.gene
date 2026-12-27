@@ -1,0 +1,12 @@
+# A bottle gourd hung up to dry: its skin turned to wood, and the mould of that winter drew maps on it.
+ground colour #a07849 rough .48 soft .5 coat .22 coat_rough .34
+gene hue noise 60 oct 6 colour #8f683f to #b8945f by hue
+gene mould noise 26 oct 8 gain .64 curve .50 .56 colour #5d432b rough .7 coat .05 much .7
+gene line stands mould 2.4 .5 curve .55 .8 when mould .3 .9 stain #4c3522 much .7
+gene mould2 noise 11 oct 7 gain .64 curve .56 .62 colour #6b4d30 rough .7 coat .05 much .6
+gene spot cells 9 dome share .3 vary .9 oct 2 curve .1 .3 colour #50361f much .7
+gene pock cells 3 dome share .12 vary .8 curve 0 .5 height -.25 stain #7b5c3a
+gene stem is y curve .74 .80 colour #6d5840 rough .9 soft .9 coat 0
+gene rib noise 3 30 3 oct 3 ridge 1 when stem .3 .9 height -.5 stain #6b563c
+with scratched .4
+with dust .3

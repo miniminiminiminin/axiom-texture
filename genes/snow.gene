@@ -1,0 +1,14 @@
+# Snow the wind has packed: soft low drift, a grained skin that glints, the tips of dead grass standing through.
+ground colour #f4f5f6 rough .62 soft 1 deep 6
+without aged
+gene lie noise 800 oct 3 gain .5 ragged 0 height 12
+gene tongue noise 460 190 460 flat oct 3 gain .42 warp 60 240 ragged 0 height 12
+gene drift noise 240 80 240 flat oct 4 gain .5 ragged 0 height 9
+gene pock noise 24 oct 4 gain .6 ragged 0 curve .60 .40 height -2.4
+gene grain noise 5 oct 3 gain .8 ragged 0 height .9 stain #f6f7f8 to #ffffff by grain
+gene glint cells 4 number curve .90 .95 rough .16 much .9
+gene thin noise 170 oct 4 curve .50 .70
+gene tip strokes 28 wide 3 loose 2 vary .9 share .7 gather .5 bend .6 seed 4 when thin .1 .8 height 2.4 colour #94845f to #bcab84 by piece deep 0 rough .85 much .9
+gene tip2 strokes 36 wide 3 loose 2 vary .9 share .10 gather .8 bend .5 seed 5 height 2.4 colour #9a8a64 to #c4b48e by piece deep 0 rough .85 much .9
+gene chaff cells 8 dome share .10 vary .6 gather .85 warp 2 5 curve .1 .5 when thin .1 .8 colour #a2947a deep 0 much .6
+gene low1 stands height 40 14 curve .47 .2 stain #eef2f8 much .5

@@ -1,0 +1,12 @@
+# Gravel in grey paste, cast against boards and then broken.
+ground colour #8d8a83 rough .92 soft .85
+gene tone noise 40 oct 7 gain .62 stain #ffffff to #a8a49b by tone
+gene gravel cells 13 dome oct 2 vary .7 share .9 gather .1 jitter .9 warp 2.5 7
+gene bare noise 50 oct 5 curve .40 .56
+gene grav is gravel curve .12 .20 when bare 0 1 colour #5f5a55 to #9a8d7c by gravel.piece rough .55 height .7
+gene vein noise 5 oct 6 when grav .3 .9 stain #ffffff to #a39a8d by vein
+gene socket is gravel curve .02 .12 when bare 0 1 when grav .6 .1 height -.6 stain #6d6861
+gene sand_ cells 1.6 number stain #ffffff to #8d877c by sand_ much .7
+gene grit_ cells 1.4 plane oct 2 height .22
+gene damp noise 38 oct 6 curve .52 .62 stain #8d8880 much .8
+with dust .2

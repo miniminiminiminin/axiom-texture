@@ -1,0 +1,19 @@
+# Black limestone turned and polished, white where it cracked and healed; rubbed grey on the rim, water spots inside.
+ground colour #161619 rough .38 soft .3 coat .55 coat_rough .085
+gene tone noise 40 oct 6 gain .62 colour #131316 to #2b2b30 by tone much .9
+gene flow noise 74 40 60 oct 7 gain .56 ridge 1 tilt 25 40 warp 14 50
+gene where noise 52 oct 3 curve .36 .60
+gene vein is flow curve .872 .935 when where 0 1 colour #cfcbc3 rough .34 much .85
+gene mist is flow curve .78 .93 when where .2 1 colour #3c3c42 much .4
+gene hair noise 30 14 24 oct 7 ridge 1 warp 5 14 curve .87 .935 when where .9 .2 colour #97948e much .55
+gene net1 cells 104 46 70 border tilt 30 20 warp 6 34 curve .019 .002 when where .1 .7 colour #cfcbc3 rough .34 much .9
+gene net2 cells 31 17 24 border tilt 10 40 warp 3 20 curve .018 .002 when where .7 .3 colour #9b9892 much .55
+gene shell cells 4 dome vary .8 share .04 gather .9 curve .3 .5 colour #6b6a69 much .5
+gene lathe layers .9 vary 1 height .008 rough .36 much .4
+gene hand noise 24 oct 6 gain .62 curve .46 .66 rough .48 coat .15 coat_rough .3 much .7
+gene worn is edge curve .25 .75 colour #4b4b4f rough .5 coat .05 much .4
+gene knocked noise 21 oct 3 curve .62 .70
+gene chip cells 5 plane oct 5 gain .6 curve .36 .16 when edge .2 .7 when knocked 0 1 height -.5 colour #86858a rough .85 coat 0
+gene spots cells 7 dome vary .9 share .12 gather .9 curve .02 .10 colour #7b7a78 rough .5 much .25
+with scratched .7
+with dust .3

@@ -1,0 +1,7 @@
+# Two pieces, one laid over the other and sewn down with waxed thread.
+gene lap is across curve .300 .306 height 1.7
+gene edge_ is across curve .292 .300 when across .310 .304 colour #6d5038 much .5
+gene line is across curve .318 .322 when across .332 .327
+gene stitch wave 4.8 flat tilt 90 curve .30 .42 when line .3 .9 colour #a58a66 rough .75 soft .8 coat 0 height .45
+gene sunk fill when line .1 .7 height -.55
+gene pull_ noise 6 24 6 flat oct 3 when across .40 .33 when across .28 .32 height .8

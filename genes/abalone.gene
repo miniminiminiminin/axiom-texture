@@ -1,0 +1,15 @@
+# The house of a sea snail: rough and red outside, and inside a pile of plates as thin as light is long.
+ground colour #5d443a rough .9 soft .8
+gene low is y curve .37 .31
+gene ridge_ noise 5 30 5 oct 4 ridge 1 when low .2 .8 height .5 stain #a98b78
+gene crust noise 14 oct 6 curve .5 .66 when low .2 .8 colour #9c9184 height .6 much .8
+gene in fill when up .5 .56 colour #cbcac3 rough .26 metal .36 soft .3 film 230 coat 1 coat_rough .08
+gene bowl is y ramp .37 .16
+gene pleat noise 20 7 12 oct 5 gain .6 ridge .8 warp 9 26 when bowl .05 .8 height 1.3
+gene grow_ layers 5 vary 1 tilt 70 20 warp 6 40 when bowl .5 1 height .05
+gene swirl noise 34 16 22 oct 5 gain .55 warp 14 30 curve .25 .75 when in .5 1 film 440
+gene swirl2 noise 9 5 7 oct 4 gain .6 warp 5 12 curve .5 .8 when in .5 1 film 210 much .6
+gene milk noise 26 oct 6 curve .40 .62 when in .5 1 metal .14 rough .34 colour #cfccc3 much .9
+gene lip is y curve .355 .40 colour #6a5346 metal 0 film 0 coat .1 rough .85 much .9
+gene stainy noise 16 oct 6 curve .56 .74 when in .5 1 colour #7a6c50 metal .2 much .5
+without aged

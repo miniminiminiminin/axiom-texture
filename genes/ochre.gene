@@ -1,0 +1,4 @@
+# Yellow earth.
+from pigment
+ground colour #8d6430 rough 1 soft 1
+gene tone noise 7 oct 5 colour #7d5626 to #a27842 by tone

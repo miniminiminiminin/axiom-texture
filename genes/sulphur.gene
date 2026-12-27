@@ -1,0 +1,10 @@
+# Sulphur from the mouth of a fumarole, on the pale rock it ate.
+ground colour #b3971c rough .12 soft .4
+gene tone noise 11 oct 4 colour #9c7a10 to #c4b23a by tone
+gene frost noise 9 oct 6 curve .56 .72 rough .5 through .1 colour #c9be6c much .7
+gene rock is y curve .30 .18 through 0 colour #8f8778 rough .95 soft .9
+gene grit noise 2 oct 5 gain .7 when rock .2 .9 height .8 stain #ffffff to #8b8172 by grit
+gene dusty noise 6 oct 6 curve .5 .66 when rock .3 1 colour #b5a549 much .6
+clear 1.96 5 14 170
+gene milk noise 12 oct 4 curve .2 .6 through .34
+without aged

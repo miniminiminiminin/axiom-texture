@@ -1,0 +1,23 @@
+# Gobi pavement: the wind took the sand and left the stones, close set, each darkened by a varnish of desert years, on pale sand.
+ground colour #b8a68a rough .95 soft 1
+without aged
+gene lie noise 600 oct 4 gain .5 ragged 0 height 9
+gene sand noise 70 oct 6 gain .6 ragged 0 stain #e0d9ce to #ffffff by sand height 3
+gene grain noise 6 oct 3 gain .7 ragged 0 stain #cfc7bb to #ffffff by grain height 1
+gene big cells 66 dome share .42 vary .45 gather .25 warp 15 34 oct 1 curve .02 .46 height 12
+gene mid cells 36 dome share 1 vary .25 gather 0 warp 9 20 oct 1 when big .05 0 curve .03 .46 height 7.5
+gene mid2 cells 27 dome share 1 vary .25 gather 0 warp 7 16 oct 1 when big .04 0 when mid .04 0 curve .03 .46 height 5.5
+gene small cells 16 dome share 1 vary .3 gather 0 warp 4 9 oct 1 when big .03 0 when mid .03 0 when mid2 .03 0 curve .04 .5 height 3.2 colour #6a5e52 to #baa98f by piece rough .7 much .95
+gene tiny cells 8 dome share .7 vary .5 gather .3 warp 2 5 oct 1 when mid .03 0 when mid2 .03 0 when small .03 0 curve .04 .5 height 1.6 colour #75685a to #c4b498 by piece rough .8 much .9
+gene cb is big curve .02 .12 colour #4f463f to #8d7d6d by big.piece rough .55
+gene cm is mid curve .02 .12 colour #473f39 to #9a8a78 by mid.piece rough .55
+gene cn is mid2 curve .02 .12 colour #51483f to #a89884 by mid2.piece rough .6
+gene rusty is mid.piece curve .74 .80 when mid .05 .2 stain #f2b698 much .6
+gene white is mid2.piece curve .88 .91 when mid2 .05 .2 colour #d6cfc2 much .9
+gene black is big.piece curve .30 .24 when big .05 .2 colour #3a3532 rough .42 much .8
+gene shard cells 13 plane oct 3 when big .1 .4 height 3.4 stain #c9c3bc to #ffffff by shard
+gene shard2 cells 9 plane oct 2 when mid .1 .4 height 2 stain #c9c3bc to #ffffff by shard2
+gene varnish noise 26 oct 5 curve .5 .7 when big .3 1 rough .34 stain #b9b2ac much .6
+gene dusty noise 34 oct 6 curve .50 .72 colour #b8a78c rough .95 much .38
+gene low1 stands height 9 4 curve .46 .14 stain #96866f much .75
+gene low2 stands height 30 9 curve .47 .16 stain #b5a994 much .4

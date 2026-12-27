@@ -1,0 +1,13 @@
+# Corrugated steel out of the zinc bath: crystals of zinc as broad as a thumbnail, dulling to white.
+ground colour #a4a8ab rough .34 metal 1
+gene spang cells 10 number flat warp 3 7 seed 41 colour #747c82 to #ced3d6 by spang
+gene s1 is spang.piece curve .50 .51 rough .22 brushed .55
+gene s2 is spang.piece curve .75 .76 rough .50 brushed -.5
+gene fern strokes 8 wide .35 way 20 loose 1.4 share 1 gather 0 stain #d9dcde much .5
+gene fern2 strokes 7 wide .30 way 100 loose 1.4 share 1 gather 0 seed 5 when s1 .3 .7 stain #cdd1d3 much .5
+gene seam_ cells 10 border flat warp 3 7 seed 41 curve .035 .0 stain #b8bcbe much .15
+gene bloom noise 50 oct 8 gain .66 curve .58 .80 colour #aeb2b2 rough .55 metal .7 much .4
+gene white noise 14 oct 7 gain .66 curve .58 .74 when bloom .3 1 colour #d2d3cf rough .95 metal 0 much .5
+gene edge_ noise 12 oct 6 curve .45 .6 when rim .5 0 colour #6a4630 rough .9 metal 0 much .7
+with scratched .6
+with dust .12

@@ -1,0 +1,28 @@
+# What befalls every surface, whatever it is of: a finest grain, dirt that gathers in what is low, hands that rub what is high, and
+# neither colour nor gloss left whole. Every genome gets these after its own genes; `without aged` keeps them off, and each is a dial.
+gene grit noise 1.6 oct 6 gain .74 when rough .30 .7 height .17
+gene tooth cells 1.5 plane oct 3 when rough .5 .95 height .10
+gene tone noise 30 oct 8 gain .66 curve .2 .8 when rough .08 .5 stain #ffffff to #cdc3b6 by tone
+gene cast noise 55 oct 5 curve .25 .75 ragged 0 stain #fff4e8 to #e8efff by cast much .5
+gene speck noise .9 oct 3 gain .8 curve .25 .75 when rough .3 .8 stain #ffffff to #a59a8e by speck much .5
+# Relief, gloss and shade have one cause: what is worn is smooth, what is
+# clogged or scoured is dull, and where a finish is lost it is dull and pale.
+gene mottle noise 2.2 oct 7 gain .80
+gene dulled is mottle curve .48 .74 rough .97 stain #cbc1b6 much .42 when coat .3 .06
+gene sleek is mottle curve .52 .28 rough .16 much .36 when rough .92 .74 when rough .10 .24
+gene unfinished is mottle curve .50 .74 rough .92 coat .02 stain #ffffff much .5 when coat .04 .14
+gene low1 stands height .8 .07 curve .48 .12
+gene low3 stands height 3.5 .35 curve .47 .10
+gene low9 stands height 14 1.8 curve .46 .12
+gene soil1 is low1 stain #7a6b5d rough .96 ragged .3 much .45
+gene soil3 is low3 stain #6b5d51 rough .96 ragged .6 much .45
+gene soil9 is low9 stain #766a5f ragged .6 much .30
+gene filth noise 24 oct 6 curve .42 .60 when low3 .15 .7 colour #453a30 rough .95 metal 0 coat 0 soft .9 much .5
+gene high1 stands height 1 .08 curve .56 .95
+gene high5 stands height 6 .6 curve .54 .9
+gene worn1 is high1 rough .22 much .40 when rough .95 .7 when rough .12 .30
+gene rub1 is high1 colour #e6dccd much .06 when red .02 .2 when rough .12 .30 when coat .5 .1
+gene rub5 is high5 colour #e6dccd rough .30 ragged .5 much .10 when red .02 .2 when rough .12 .30 when coat .5 .1
+gene handled noise 26 oct 8 gain .62 curve .44 .66 when rough .55 .12 rough .5 ragged .6 much .30
+gene polished noise 19 oct 8 gain .62 curve .50 .74 when rough .3 .6 rough .22 ragged .6 much .25
+gene hair strokes 30 wide .10 loose .9 way 25 vary .9 share .35 when rough .5 .3 rough .6 height -.006 much .55

@@ -1,0 +1,6 @@
+from feltgrey
+ground colour #2f4168 rough .95 soft 1 fuzz .3
+gene mix noise 1.5 oct 4 gain .74 curve .22 .78 stain #7a86a6 to #ffffff by mix
+gene dark_ strokes 6 wide .16 loose 6 bend 3 share 1 gather 0 stain #55628a much .8
+gene pale_ strokes 7 wide .13 loose 6 bend 3 share 1 gather .2 seed 5 colour #4d689c much .5 height .06
+gene pale2 strokes 4 wide .12 loose 6 bend 3 share 1 gather 0 seed 9 colour #40588e much .45 height .05

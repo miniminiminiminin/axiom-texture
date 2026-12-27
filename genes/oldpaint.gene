@@ -1,0 +1,8 @@
+# Oil paint on wood by a window: chalky, cracked along the grain, gone where the rain stood.
+from timber
+gene bare noise 60 24 24 oct 5 curve .60 .625
+gene paint fill when bare .6 .4 colour #cec8b8 rough .6 soft .5 height .28
+gene craze split 7 3 7 deep 7 loose .3 wide .22 warp 1.5 9 when paint .5 1 height -.22 stain #565149
+gene dirt noise 26 oct 5 curve .4 .8 stain #847d72 much .7
+with grimy .6
+with dust .4

@@ -1,0 +1,19 @@
+# A mown lawn of rye and meadow grass, watered before the match: short green blades leaning every way, little soil between them.
+ground colour #3a3f22 rough .95 soft 1
+without aged
+gene lie noise 900 oct 4 gain .5 ragged 0 height 6
+gene hump noise 130 oct 5 gain .56 ragged 0 height 7
+gene soil noise 50 oct 7 gain .66 ragged 0 stain #c5bfb5 to #ffffff by soil height 4
+gene clod cells 14 dome share .7 vary .7 gather .3 warp 4 11 oct 2 height 2.6 stain #b9b2a6 to #ffffff by clod
+gene mat noise 70 oct 5 gain .64 curve .22 .50
+gene b1 strokes 40 wide 4 loose 2 vary .8 share 1 gather .1 bend .7 seed 31 when mat 0 .6 height 1.8 colour #24451c to #356128 by piece rough .9 much .9
+gene b2 strokes 30 wide 3.8 loose 2 vary .8 share 1 gather .1 bend .8 seed 32 when mat 0 .6 height 1.8 colour #28491d to #3b682a by piece rough .9 much .9
+gene straw strokes 40 wide 3 loose 2 vary .9 share .25 gather .3 bend .5 seed 21 height 1.6 colour #5d6a38 to #7b8748 by piece much .85
+gene b3 strokes 46 wide 3.8 loose 2 vary .8 share 1 gather .2 bend .6 seed 33 when mat 0 .7 height 2 colour #2c5220 to #44752e by piece rough .9 much .9
+gene b4 strokes 34 wide 3.6 loose 2 vary .8 share 1 gather .2 bend .7 seed 34 when mat 0 .7 height 2 colour #305722 to #4b7d32 by piece rough .9 much .92
+gene straw2 strokes 36 wide 3 loose 2 vary .9 share .12 gather .5 bend .4 seed 22 height 1.4 colour #66743d to #87924f by piece much .85
+gene b5 strokes 54 wide 3.4 loose 2 vary .8 share .8 gather .3 bend .5 seed 35 height 2 colour #365f26 to #558838 by piece rough .85 much .92
+gene b6 strokes 40 wide 3.2 loose 2 vary .8 share .5 gather .5 bend .6 seed 36 height 2 colour #3b6529 to #5c8f3d by piece rough .85 much .92
+gene leaf cells 16 dome share .12 vary .5 gather .85 warp 4 9 curve .1 .35 height 2.4 colour #2d5421 to #447430 by piece rough .6 much .85
+gene low1 stands height 9 4 curve .46 .16 stain #7d9070 much .7
+gene low2 stands height 40 14 curve .47 .18 stain #9fae92 much .5

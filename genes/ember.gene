@@ -1,0 +1,13 @@
+# Charcoal pressed into a groove and blown on: white-hot where the draught gets in, a black crust over it, ash on what has burnt out.
+ground colour #15100e rough .95 soft .9
+gene lump cells 2.2 plane oct 3 height .30
+gene breath noise 40 oct 4 curve .34 .62
+gene heart noise 8 oct 7 gain .74 curve .38 .60
+gene low is heart when breath 0 .8 colour #ff2e06 glow 4.5
+gene hot is heart curve .3 .85 when breath .10 .9 colour #ff5a14 glow 18
+gene white is heart curve .66 1 when breath .4 1 colour #ff8c30 glow 38
+gene crust cells 3.4 border oct 2 curve .02 .10
+gene cold is crust when breath .9 .2 colour #1a1311 glow .15 much .85
+gene ash noise 7 oct 6 gain .7 curve .50 .62 when breath .55 .05 colour #8f8a84 glow 0 rough 1 much .9
+gene fleck noise 1.4 oct 4 gain .7 curve .58 .68 colour #57504b glow 0 rough 1 much .85
+without aged

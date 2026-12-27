@@ -1,0 +1,11 @@
+# Flax, spun by hand and never quite even, washed until it hangs in small hard creases.
+ground colour #b3aa9c rough .92 soft .3 fuzz .05 through .3
+gene cloth weave .62 .62 over 1 1 1 vary .5 twist .7 warp .7 9 height .07
+gene dye is cloth.piece stain #ffffff to #b7ac9b by dye
+gene slub noise 16 .62 .8 flat oct 3 curve .4 .8 stain #ffffff to #cabfae by slub height .05
+gene crease noise 26 oct 2 ragged 0 ridge 1 curve .55 .98 height .12
+gene white is crease curve .6 1 stain #fffaf0 much .3
+gene deep is cloth ramp .4 .05 stain #6b6153
+gene hem is rim ramp .86 .82 height .45
+gene hemline is rim curve .74 .79 when rim .86 .82 stain #8d8375 height -.25 much .8
+gene stitch wave 3.1 flat when hemline .3 .9 height .2 curve .4 .7 colour #d8cfbf much .6

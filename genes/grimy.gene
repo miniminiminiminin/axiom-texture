@@ -1,0 +1,5 @@
+# Hands, oil and smoke: dark, in the hollows first.
+gene low stands height 3 .35 ramp .55 .25
+gene cloud noise 45 oct 5 curve .35 .75
+gene in is low stain #342d27 much .8
+gene on is cloud stain #847b71 much .6

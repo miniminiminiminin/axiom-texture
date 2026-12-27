@@ -1,0 +1,10 @@
+# Cork ground to grains and baked together.
+ground colour #8f7a61 rough .92 soft .9
+gene gran cells 2.6 2 2.6 number seed 21 warp .9 3 colour #75604a to #a48c70 by gran
+gene gran2 cells 1.7 number seed 22 stain #ffffff to #c9b8a2 by gran2 much .7
+gene gap cells 2.6 2 2.6 border seed 21 warp .9 3 curve .06 .0 stain #5b4735 height -.35
+gene dark cells 4 number seed 23 warp .8 3 curve .87 .88 colour #45372a
+gene pale cells 5 number seed 24 warp .8 3 curve .90 .91 colour #b5a58b much .8
+gene lean_ cells 3.4 facet seed 25 height .3
+gene hole cells 2.6 dome share .14 vary .9 curve .1 .6 height -.6 stain #6a5340
+with dust .25

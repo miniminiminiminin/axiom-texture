@@ -1,0 +1,12 @@
+# Paint on a workshop's concrete, dyed as whatever wears it: rolled on thick, polished where people walk, worn to the gravel in patches.
+ground colour #dedcd6 rough .5 soft .5 coat .5 coat_rough .22
+without aged
+gene float_ noise 260 oct 3 gain .5 height .5
+gene tone noise 420 oct 7 gain .62 stain #ffffff to #c9c4ba by tone
+gene walk noise 700 oct 4 curve .42 .68 coat .8 coat_rough .12 much .9
+gene scuff strokes 120 wide .8 way 20 loose .7 share .5 vary .9 gather .5 stain #b9b4ab coat_rough .45 much .6
+gene gravel cells 9 dome oct 2 vary .7 share .85 jitter .9 warp 2 6
+gene worn noise 330 oct 9 gain .66 curve .575 .60 ragged .3 colour #8b867b rough .92 soft .85 coat 0 height -.7
+gene stone is gravel curve .14 .22 when worn .5 .9 colour #6d665d to #a89b89 by gravel.piece rough .6 height .3
+gene craze split 160 160 160 deep 6 loose .7 wide .35 warp 8 40 height -.35 stain #6b665d much .8
+gene dust noise 40 oct 6 curve .5 .8 stain #d8d0c2 rough .8 much .35

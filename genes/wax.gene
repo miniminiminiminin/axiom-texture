@@ -1,0 +1,6 @@
+# Beeswax poured and left: light goes in and comes out further on.
+ground colour #c08a3e rough .30 soft .3 deep 4
+gene flow_ noise 30 9 30 oct 3 height .5
+gene skin noise 7 oct 5 curve .45 .7 rough .5 height .06 much .8
+gene bloom noise 15 oct 7 gain .62 curve .54 .70 colour #dcbf8c deep 1.5 rough .75 much .7
+gene knock strokes 13 wide .3 way 20 loose .5 share .35 height -.15 stain #ffe9c4 much .5
