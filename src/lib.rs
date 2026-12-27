@@ -2,8 +2,12 @@
 //! cell of a sheet, so that colour, height, roughness, metal and the rest come out of the same history and agree with each other.
 //!
 //! ```no_run
-//! use axiom_texture::{Engine, Genome, Library, Sheet};
+//! # #[cfg(not(windows))]
+//! # fn main() {}
+//! # #[cfg(windows)]
 //! # fn main() -> axiom_texture::Result<()> {
+//! use axiom_texture::{Engine, Genome, Library, Sheet};
+//!
 //! let genome = Genome::read(&Library::built_in(), "rust dust=0.4")?;
 //! let maps = Engine::new()?.grow(&genome, &Sheet { mm: [120., 120.], texel: 0.1, seed: 1 })?;
 //! maps.save("out".as_ref(), "rust")?;
