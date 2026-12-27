@@ -1,5 +1,7 @@
 # axiom-texture
 
+[![ci](https://github.com/miniminiminiminin/axiom-texture/actions/workflows/ci.yml/badge.svg)](https://github.com/miniminiminiminin/axiom-texture/actions/workflows/ci.yml)
+
 **Grow physically based textures from a few lines of text.** No scans, no pictures, no trained model: every texel is computed on the graphics card by *genes*,
 lines of a small language that are expressed one after another in every cell of a surface, and by cellular automata that settle grain, pores, furrows and cracks
 among themselves. Colour, height, normal, roughness and metal come out of one history, so dirt lies where the surface is low and wear where it is high.

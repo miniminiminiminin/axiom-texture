@@ -1,0 +1,76 @@
+# A tag like v0.1.0 becomes a draft release with the program, its checksum and a signed statement of where it was built. A person publishes the draft.
+# Started by hand it builds everything and releases nothing.
+name: release
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+
+jobs:
+  # Runs code of other people's packages, and so has no right to write anything.
+  build:
+    runs-on: windows-2025
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: the tag is the version, and lies on main
+        if: github.ref_type == 'tag'
+        run: |
+          version=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
+          test "$GITHUB_REF_NAME" = "v$version"
+          git merge-base --is-ancestor "$GITHUB_SHA" origin/main
+      - run: cargo test --release --locked
+      - run: cargo build --release --locked --target x86_64-pc-windows-msvc
+        env:
+          RUSTFLAGS: -C target-feature=+crt-static # so that nobody has to install a runtime first
+      - name: pack
+        run: |
+          name=axiom-texture-x86_64-windows
+          mkdir -p "$name"
+          cp target/x86_64-pc-windows-msvc/release/axiom-texture.exe README.md README.ko.md LICENSE-MIT LICENSE-APACHE "$name"
+          cp -r genes docs "$name"
+          python .github/third_party.py > "$name/THIRD-PARTY.txt"
+          "./$name/axiom-texture.exe" --list | grep -qx rust
+          7z a -tzip "$name.zip" "$name" > /dev/null
+          sha256sum "$name.zip" > "$name.zip.sha256"
+          cat "$name.zip.sha256"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: program
+          path: axiom-texture-x86_64-windows.zip*
+          if-no-files-found: error
+          retention-days: 7
+
+  # May write, and so runs nothing but GitHub's own.
+  draft:
+    if: github.ref_type == 'tag'
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: program
+      - run: sha256sum --check axiom-texture-x86_64-windows.zip.sha256
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: axiom-texture-x86_64-windows.zip
+      - run: gh release create "$GITHUB_REF_NAME" axiom-texture-x86_64-windows.zip* --repo "$GITHUB_REPOSITORY" --verify-tag --draft --generate-notes --title "$GITHUB_REF_NAME"
+        env:
+          GH_TOKEN: ${{ github.token }}
